@@ -1,0 +1,2684 @@
+# Traduccions de Neteja. Un bloc per text; «ca:» és la clau (el text del codi).
+# Després d'editar: python3 Tools/strings.py (genera Resources/*.lproj i comprova que no falti res).
+# Termes de macOS: Paperera = Trash / Papelera / Corbeille / Papierkorb / Cestino / Lixo.
+
+ca: %@ (%@) es mourà a la paperera. Ho podràs recuperar fins que la buidis.
+en: %@ (%@) will be moved to the Trash. You can recover it until you empty the Trash.
+es: %@ (%@) se trasladará a la Papelera. Podrás recuperarlo hasta que la vacíes.
+fr: %@ (%@) sera placé dans la corbeille. Vous pourrez le récupérer tant que vous ne la videz pas.
+de: %@ (%@) wird in den Papierkorb gelegt. Du kannst es wiederherstellen, bis du ihn entleerst.
+it: %@ (%@) verrà spostato nel Cestino. Potrai recuperarlo finché non lo svuoti.
+pt: %@ (%@) será movido para o Lixo. Você poderá recuperá-lo até esvaziar o Lixo.
+
+ca: %@ a recuperar
+en: %@ to reclaim
+es: %@ por recuperar
+fr: %@ à récupérer
+de: %@ freizugeben
+it: %@ da recuperare
+pt: %@ a recuperar
+
+ca: %@ de %@
+en: %@ of %@
+es: %@ de %@
+fr: %@ sur %@
+de: %@ von %@
+it: %@ di %@
+pt: %@ de %@
+
+ca: %@ està obert. Tanca'l abans de netejar-ne la memòria cau.
+en: %@ is open. Quit it before cleaning its cache.
+es: %@ está abierto. Ciérralo antes de limpiar su caché.
+fr: %@ est ouvert. Quittez-le avant de nettoyer son cache.
+de: %@ ist geöffnet. Beende es, bevor du seinen Cache bereinigst.
+it: %@ è aperto. Chiudilo prima di pulirne la cache.
+pt: %@ está aberto. Encerre-o antes de limpar o cache.
+
+ca: %@ està oberta. Tanca-la abans de desinstal·lar-la.
+en: %@ is open. Quit it before uninstalling it.
+es: %@ está abierta. Ciérrala antes de desinstalarla.
+fr: %@ est ouverte. Quittez-la avant de la désinstaller.
+de: %@ ist geöffnet. Beende die App, bevor du sie deinstallierst.
+it: %@ è aperta. Chiudila prima di disinstallarla.
+pt: %@ está aberto. Encerre-o antes de desinstalá-lo.
+
+ca: %@ marcats
+en: %@ selected
+es: %@ seleccionados
+fr: %@ sélectionnés
+de: %@ ausgewählt
+it: %@ selezionati
+pt: %@ selecionados
+
+ca: %@ no s'ha tancat. Potser té un diàleg obert o canvis sense desar.
+en: %@ didn't quit. It may have a dialog open or unsaved changes.
+es: %@ no se ha cerrado. Puede que tenga un cuadro de diálogo abierto o cambios sin guardar.
+fr: %@ ne s'est pas fermé. Une fenêtre de dialogue est peut-être ouverte ou des modifications ne sont pas enregistrées.
+de: %@ wurde nicht beendet. Möglicherweise ist ein Dialog offen oder es gibt ungesicherte Änderungen.
+it: %@ non si è chiuso. Potrebbe avere una finestra di dialogo aperta o modifiche non salvate.
+pt: %@ não foi encerrado. Talvez haja uma caixa de diálogo aberta ou alterações não salvas.
+
+ca: %@ per recuperar
+en: %@ to reclaim
+es: %@ por recuperar
+fr: %@ à récupérer
+de: %@ freizugeben
+it: %@ da recuperare
+pt: %@ a recuperar
+
+ca: %@ s'ha desactivat i el fitxer és a la paperera.
+en: %@ was disabled and its file is in the Trash.
+es: %@ se ha desactivado y el archivo está en la Papelera.
+fr: %@ a été désactivé et son fichier est dans la corbeille.
+de: %@ wurde deaktiviert und die Datei liegt im Papierkorb.
+it: %@ è stato disattivato e il file è nel Cestino.
+pt: %@ foi desativado e o arquivo está no Lixo.
+
+ca: %@ s'ha desactivat. El fitxer s'ha desat a %@.
+en: %@ was disabled. Its file was saved to %@.
+es: %@ se ha desactivado. El archivo se ha guardado en %@.
+fr: %@ a été désactivé. Son fichier a été enregistré dans %@.
+de: %@ wurde deaktiviert. Die Datei wurde unter %@ gesichert.
+it: %@ è stato disattivato. Il file è stato salvato in %@.
+pt: %@ foi desativado. O arquivo foi salvo em %@.
+
+ca: %@ s'ha mogut a la paperera (%@).
+en: %@ was moved to the Trash (%@).
+es: %@ se ha trasladado a la Papelera (%@).
+fr: %@ a été placé dans la corbeille (%@).
+de: %@ wurde in den Papierkorb gelegt (%@).
+it: %@ è stato spostato nel Cestino (%@).
+pt: %@ foi movido para o Lixo (%@).
+
+ca: %@ · %@ marcats
+en: %@ · %@ selected
+es: %@ · %@ seleccionados
+fr: %@ · %@ sélectionnés
+de: %@ · %@ ausgewählt
+it: %@ · %@ selezionati
+pt: %@ · %@ selecionados
+
+ca: %@ · es mouran a la paperera
+en: %@ · will be moved to the Trash
+es: %@ · se trasladarán a la Papelera
+fr: %@ · seront placés dans la corbeille
+de: %@ · werden in den Papierkorb gelegt
+it: %@ · verranno spostati nel Cestino
+pt: %@ · serão movidos para o Lixo
+
+ca: %@: no es toca perquè %@
+en: %@: left untouched because %@
+es: %@: no se toca porque %@
+fr: %@ : non modifié car %@
+de: %@: bleibt unverändert, weil %@
+it: %@: non viene toccato perché %@
+pt: %@: não foi alterado porque %@
+
+ca: %@: no s'ha pogut moure a la paperera
+en: %@: couldn't be moved to the Trash
+es: %@: no se ha podido trasladar a la Papelera
+fr: %@ : impossible de le placer dans la corbeille
+de: %@: konnte nicht in den Papierkorb gelegt werden
+it: %@: impossibile spostarlo nel Cestino
+pt: %@: não foi possível mover para o Lixo
+
+ca: %@: s'ha mogut a %@
+en: %@: moved to %@
+es: %@: se ha movido a %@
+fr: %@ : déplacé vers %@
+de: %@: wurde nach %@ verschoben
+it: %@: spostato in %@
+pt: %@: movido para %@
+
+ca: %@: ubicació protegida
+en: %@: protected location
+es: %@: ubicación protegida
+fr: %@ : emplacement protégé
+de: %@: geschützter Ort
+it: %@: posizione protetta
+pt: %@: local protegido
+
+ca: %ld apps · %@
+en: %ld apps · %@
+es: %ld apps · %@
+fr: %ld apps · %@
+de: %ld Apps · %@
+it: %ld app · %@
+pt: %ld apps · %@
+
+ca: %ld cicles
+en: %ld cycles
+es: %ld ciclos
+fr: %ld cycles
+de: %ld Ladezyklen
+it: %ld cicli
+pt: %ld ciclos
+
+ca: %ld còpies de %@ · %@ repetits
+en: %ld copies of %@ · %@ duplicated
+es: %ld copias de %@ · %@ repetidos
+fr: %ld copies de %@ · %@ en double
+de: %ld Kopien à %@ · %@ doppelt
+it: %ld copie da %@ · %@ ripetuti
+pt: %ld cópias de %@ · %@ repetidos
+
+ca: %ld d %ld h
+en: %ld d %ld h
+es: %ld d %ld h
+fr: %ld j %ld h
+de: %ld T. %ld Std.
+it: %ld g %ld h
+pt: %ld d %ld h
+
+ca: %ld dispositiu no disponible.
+en: %ld unavailable device.
+es: %ld dispositivo no disponible.
+fr: %ld appareil indisponible.
+de: %ld nicht verfügbares Gerät.
+it: %ld dispositivo non disponibile.
+pt: %ld dispositivo indisponível.
+
+ca: %ld dispositius no disponibles.
+en: %ld unavailable devices.
+es: %ld dispositivos no disponibles.
+fr: %ld appareils indisponibles.
+de: %ld nicht verfügbare Geräte.
+it: %ld dispositivi non disponibili.
+pt: %ld dispositivos indisponíveis.
+
+ca: %ld element
+en: %ld item
+es: %ld elemento
+fr: %ld élément
+de: %ld Objekt
+it: %ld elemento
+pt: %ld item
+
+ca: %ld element d'inici és resta d'una app desinstal·lada.
+en: %ld login item is left over from an uninstalled app.
+es: %ld ítem de inicio es un resto de una app desinstalada.
+fr: %ld élément d'ouverture provient d'une app désinstallée.
+de: %ld Anmeldeobjekt ist ein Rest einer deinstallierten App.
+it: %ld elemento di login è un residuo di un'app disinstallata.
+pt: %ld item de início é resto de um app desinstalado.
+
+ca: %ld element no s'ha pogut moure.
+en: %ld item couldn't be moved.
+es: %ld elemento no se ha podido mover.
+fr: %ld élément n'a pas pu être déplacé.
+de: %ld Objekt konnte nicht bewegt werden.
+it: %ld elemento non è stato spostato.
+pt: %ld item não pôde ser movido.
+
+ca: %ld element no s'ha pogut moure. Passa el ratolí per sobre per veure'n el motiu.
+en: %ld item couldn't be moved. Hover over this text to see why.
+es: %ld elemento no se ha podido mover. Pasa el puntero por encima para ver el motivo.
+fr: %ld élément n'a pas pu être déplacé. Survolez ce texte pour en voir la raison.
+de: %ld Objekt konnte nicht bewegt werden. Bewege den Zeiger darüber, um den Grund zu sehen.
+it: %ld elemento non è stato spostato. Passa il puntatore sopra per vedere il motivo.
+pt: %ld item não pôde ser movido. Passe o ponteiro por cima para ver o motivo.
+
+ca: %ld elements
+en: %ld items
+es: %ld elementos
+fr: %ld éléments
+de: %ld Objekte
+it: %ld elementi
+pt: %ld itens
+
+ca: %ld elements d'inici són restes d'apps desinstal·lades.
+en: %ld login items are left over from uninstalled apps.
+es: %ld ítems de inicio son restos de apps desinstaladas.
+fr: %ld éléments d'ouverture proviennent d'apps désinstallées.
+de: %ld Anmeldeobjekte sind Reste deinstallierter Apps.
+it: %ld elementi di login sono residui di app disinstallate.
+pt: %ld itens de início são restos de apps desinstalados.
+
+ca: %ld elements no s'han pogut moure.
+en: %ld items couldn't be moved.
+es: %ld elementos no se han podido mover.
+fr: %ld éléments n'ont pas pu être déplacés.
+de: %ld Objekte konnten nicht bewegt werden.
+it: %ld elementi non sono stati spostati.
+pt: %ld itens não puderam ser movidos.
+
+ca: %ld elements no s'han pogut moure. Passa el ratolí per sobre per veure'n el motiu.
+en: %ld items couldn't be moved. Hover over this text to see why.
+es: %ld elementos no se han podido mover. Pasa el puntero por encima para ver el motivo.
+fr: %ld éléments n'ont pas pu être déplacés. Survolez ce texte pour en voir la raison.
+de: %ld Objekte konnten nicht bewegt werden. Bewege den Zeiger darüber, um den Grund zu sehen.
+it: %ld elementi non sono stati spostati. Passa il puntatore sopra per vedere il motivo.
+pt: %ld itens não puderam ser movidos. Passe o ponteiro por cima para ver o motivo.
+
+ca: %ld h %ld min
+en: %ld h %ld min
+es: %ld h %ld min
+fr: %ld h %ld min
+de: %ld Std. %ld Min.
+it: %ld h %ld min
+pt: %ld h %ld min
+
+ca: %ld min
+en: %ld min
+es: %ld min
+fr: %ld min
+de: %ld Min.
+it: %ld min
+pt: %ld min
+
+ca: %ld%% de càrrega
+en: %ld%% load
+es: %ld%% de carga
+fr: %ld %% de charge
+de: %ld %% Auslastung
+it: %ld%% di carico
+pt: %ld%% de carga
+
+ca: A més, no ocupen espai al teu disc de dades: esborrar-les no alliberaria pràcticament res.
+en: They also don't take up space on your data volume: deleting them would free almost nothing.
+es: Además, no ocupan espacio en tu disco de datos: eliminarlas no liberaría prácticamente nada.
+fr: De plus, elles n'occupent pas d'espace sur votre volume de données : les supprimer ne libérerait presque rien.
+de: Außerdem belegen sie keinen Platz auf deinem Datenvolume: Sie zu löschen, würde praktisch nichts freigeben.
+it: Inoltre non occupano spazio sul tuo disco dati: eliminarle non libererebbe praticamente nulla.
+pt: Além disso, eles não ocupam espaço no seu volume de dados: apagá-los não liberaria praticamente nada.
+
+ca: Actius
+en: Active
+es: Activos
+fr: Actifs
+de: Aktiv
+it: Attivi
+pt: Ativos
+
+ca: Actualitza
+en: Refresh
+es: Actualizar
+fr: Actualiser
+de: Aktualisieren
+it: Aggiorna
+pt: Atualizar
+
+ca: Actualitza la llista
+en: Refresh the list
+es: Actualizar la lista
+fr: Actualiser la liste
+de: Liste aktualisieren
+it: Aggiorna l'elenco
+pt: Atualizar a lista
+
+ca: Adjunts de Mail
+en: Mail Attachments
+es: Adjuntos de Mail
+fr: Pièces jointes de Mail
+de: Mail-Anhänge
+it: Allegati di Mail
+pt: Anexos do Mail
+
+ca: Adjunts oberts des de Mail
+en: Attachments opened from Mail
+es: Adjuntos abiertos desde Mail
+fr: Pièces jointes ouvertes depuis Mail
+de: In Mail geöffnete Anhänge
+it: Allegati aperti da Mail
+pt: Anexos abertos no Mail
+
+ca: Admin
+en: Admin
+es: Admin
+fr: Admin
+de: Admin
+it: Admin
+pt: Admin
+
+ca: Agent d'inici d'una app que no està instal·lada.
+en: Launch agent from an app that isn't installed.
+es: Agente de inicio de una app que no está instalada.
+fr: Agent de lancement d'une app qui n'est pas installée.
+de: Startagent einer App, die nicht installiert ist.
+it: Agente di avvio di un'app non installata.
+pt: Agente de início de um app que não está instalado.
+
+ca: Agent d'inici que apunta a un programa que ja no existeix: %@
+en: Launch agent pointing to a program that no longer exists: %@
+es: Agente de inicio que apunta a un programa que ya no existe: %@
+fr: Agent de lancement qui pointe vers un programme qui n'existe plus : %@
+de: Startagent, der auf ein nicht mehr vorhandenes Programm verweist: %@
+it: Agente di avvio che punta a un programma che non esiste più: %@
+pt: Agente de início que aponta para um programa que não existe mais: %@
+
+ca: Agent de l'usuari
+en: User agent
+es: Agente del usuario
+fr: Agent de l'utilisateur
+de: Benutzeragent
+it: Agente dell'utente
+pt: Agente do usuário
+
+ca: Agent de tots els usuaris
+en: Agent for all users
+es: Agente de todos los usuarios
+fr: Agent de tous les utilisateurs
+de: Agent für alle Benutzer
+it: Agente di tutti gli utenti
+pt: Agente de todos os usuários
+
+ca: Agents d'inici
+en: Launch agents
+es: Agentes de inicio
+fr: Agents de lancement
+de: Startagenten
+it: Agenti di avvio
+pt: Agentes de início
+
+ca: Alimentació
+en: Power
+es: Alimentación
+fr: Alimentation
+de: Stromversorgung
+it: Alimentazione
+pt: Alimentação
+
+ca: Allibera espai al teu Mac
+en: Free up space on your Mac
+es: Libera espacio en tu Mac
+fr: Libérez de l'espace sur votre Mac
+de: Gib Speicherplatz auf deinem Mac frei
+it: Libera spazio sul tuo Mac
+pt: Libere espaço no seu Mac
+
+ca: Allibera memòria inactiva
+en: Free inactive memory
+es: Liberar memoria inactiva
+fr: Libérer la mémoire inactive
+de: Inaktiven Speicher freigeben
+it: Libera la memoria inattiva
+pt: Liberar memória inativa
+
+ca: Alta
+en: High
+es: Alta
+fr: Élevée
+de: Hoch
+it: Alta
+pt: Alta
+
+ca: Amb bateria
+en: On battery
+es: Con batería
+fr: Sur batterie
+de: Batteriebetrieb
+it: A batteria
+pt: Na bateria
+
+ca: Analitza el Mac
+en: Scan Mac
+es: Analizar el Mac
+fr: Analyser le Mac
+de: Mac analysieren
+it: Analizza il Mac
+pt: Analisar o Mac
+
+ca: Analitzador
+en: Analyzer
+es: Analizador
+fr: Analyseur
+de: Analyse
+it: Analizzatore
+pt: Analisador
+
+ca: Analitzador d'espai
+en: Space Analyzer
+es: Analizador de espacio
+fr: Analyseur d'espace
+de: Speicheranalyse
+it: Analizzatore dello spazio
+pt: Analisador de espaço
+
+ca: Analitzant…
+en: Scanning…
+es: Analizando…
+fr: Analyse en cours…
+de: Wird analysiert …
+it: Analisi in corso…
+pt: Analisando…
+
+ca: Antic
+en: Old
+es: Antiguo
+fr: Ancien
+de: Alt
+it: Vecchio
+pt: Antigo
+
+ca: Anàlisi
+en: Scan
+es: Análisis
+fr: Analyse
+de: Analyse
+it: Analisi
+pt: Análise
+
+ca: Aplicació
+en: Application
+es: Aplicación
+fr: Application
+de: Programm
+it: Applicazione
+pt: Aplicativo
+
+ca: App del sistema · %@
+en: System app · %@
+es: App del sistema · %@
+fr: App système · %@
+de: System-App · %@
+it: App di sistema · %@
+pt: App do sistema · %@
+
+ca: Apps
+en: Apps
+es: Apps
+fr: Apps
+de: Apps
+it: App
+pt: Apps
+
+ca: Apps d'Apple
+en: Apple apps
+es: Apps de Apple
+fr: Apps d'Apple
+de: Apple-Apps
+it: App di Apple
+pt: Apps da Apple
+
+ca: Apps del sistema (no es poden treure)
+en: System apps (can't be removed)
+es: Apps del sistema (no se pueden eliminar)
+fr: Apps système (impossible de les supprimer)
+de: System-Apps (können nicht entfernt werden)
+it: App di sistema (non si possono rimuovere)
+pt: Apps do sistema (não podem ser removidos)
+
+ca: Aquesta app no es pot desinstal·lar des d'aquí.
+en: This app can't be uninstalled from here.
+es: Esta app no se puede desinstalar desde aquí.
+fr: Cette app ne peut pas être désinstallée depuis ici.
+de: Diese App kann hier nicht deinstalliert werden.
+it: Questa app non si può disinstallare da qui.
+pt: Este app não pode ser desinstalado daqui.
+
+ca: Arregla el menú «Obre amb» amb apps repetides o que ja no hi són. Es tornarà a crear en uns minuts.
+en: Fixes the “Open With” menu when it shows duplicate or missing apps. It's rebuilt within a few minutes.
+es: Arregla el menú «Abrir con» cuando muestra apps repetidas o que ya no existen. Se vuelve a crear en unos minutos.
+fr: Répare le menu « Ouvrir avec » s'il affiche des apps en double ou disparues. Il est recréé en quelques minutes.
+de: Repariert das Menü „Öffnen mit“, wenn es doppelte oder fehlende Apps zeigt. Es wird in wenigen Minuten neu aufgebaut.
+it: Ripara il menu «Apri con» quando mostra app duplicate o non più presenti. Viene ricreato in pochi minuti.
+pt: Corrige o menu “Abrir com” quando mostra apps repetidos ou que não existem mais. Ele é recriado em alguns minutos.
+
+ca: Aturat
+en: Stopped
+es: Detenido
+fr: Arrêté
+de: Gestoppt
+it: Fermo
+pt: Parado
+
+ca: Baixades
+en: Downloads
+es: Descargas
+fr: Téléchargements
+de: Downloads
+it: Download
+pt: Downloads
+
+ca: Bateria
+en: Battery
+es: Batería
+fr: Batterie
+de: Batterie
+it: Batteria
+pt: Bateria
+
+ca: Buida la memòria cau de DNS
+en: Flush DNS cache
+es: Vaciar la caché de DNS
+fr: Vider le cache DNS
+de: DNS-Cache leeren
+it: Svuota la cache DNS
+pt: Limpar o cache de DNS
+
+ca: Buida la memòria de fitxers en cau. macOS ja ho fa sol; només té sentit si el Mac va lent just després de tancar apps molt grosses.
+en: Clears the file cache in memory. macOS does this on its own; it only makes sense if your Mac is slow right after quitting very large apps.
+es: Vacía la caché de archivos en memoria. macOS ya lo hace solo; solo tiene sentido si el Mac va lento justo después de cerrar apps muy grandes.
+fr: Vide le cache de fichiers en mémoire. macOS le fait déjà seul ; cela n'a de sens que si le Mac est lent juste après avoir quitté de très grosses apps.
+de: Leert den Dateicache im Arbeitsspeicher. macOS macht das selbst; sinnvoll nur, wenn der Mac direkt nach dem Beenden sehr großer Apps langsam ist.
+it: Svuota la cache dei file in memoria. macOS lo fa già da solo; ha senso solo se il Mac è lento subito dopo aver chiuso app molto pesanti.
+pt: Limpa o cache de arquivos na memória. O macOS já faz isso sozinho; só faz sentido se o Mac estiver lento logo depois de encerrar apps muito grandes.
+
+ca: Buida la paperera
+en: Empty Trash
+es: Vaciar la Papelera
+fr: Vider la corbeille
+de: Papierkorb entleeren
+it: Svuota il Cestino
+pt: Esvaziar o Lixo
+
+ca: Buida la paperera per alliberar l'espai de debò. Fins aleshores, ho pots recuperar.
+en: Empty the Trash to actually free the space. Until then, you can get everything back.
+es: Vacía la Papelera para liberar el espacio de verdad. Hasta entonces, puedes recuperarlo.
+fr: Videz la corbeille pour libérer vraiment l'espace. D'ici là, vous pouvez tout récupérer.
+de: Entleere den Papierkorb, um den Platz wirklich freizugeben. Bis dahin kannst du alles wiederherstellen.
+it: Svuota il Cestino per liberare davvero lo spazio. Fino ad allora puoi recuperare tutto.
+pt: Esvazie o Lixo para liberar o espaço de verdade. Até lá, você pode recuperar tudo.
+
+ca: Buidar-la allibera l'espai de debò. Les fotos i els vídeos no s'esborren mai.
+en: Emptying it actually frees the space. Photos and videos are never deleted.
+es: Vaciarla libera el espacio de verdad. Las fotos y los vídeos nunca se eliminan.
+fr: La vider libère vraiment l'espace. Les photos et les vidéos ne sont jamais supprimées.
+de: Erst das Entleeren gibt den Platz frei. Fotos und Videos werden nie gelöscht.
+it: Svuotarlo libera davvero lo spazio. Foto e video non vengono mai eliminati.
+pt: Esvaziá-lo libera o espaço de verdade. Fotos e vídeos nunca são apagados.
+
+ca: Buida…
+en: Empty…
+es: Vaciar…
+fr: Vider…
+de: Entleeren …
+it: Svuota…
+pt: Esvaziar…
+
+ca: Busca
+en: Search
+es: Buscar
+fr: Rechercher
+de: Suchen
+it: Cerca
+pt: Buscar
+
+ca: Buscant duplicats…
+en: Looking for duplicates…
+es: Buscando duplicados…
+fr: Recherche des doublons…
+de: Duplikate werden gesucht …
+it: Ricerca dei duplicati…
+pt: Procurando duplicados…
+
+ca: Buscant elements d'inici…
+en: Looking for login items…
+es: Buscando ítems de inicio…
+fr: Recherche des éléments d'ouverture…
+de: Anmeldeobjekte werden gesucht …
+it: Ricerca degli elementi di login…
+pt: Procurando itens de início…
+
+ca: Buscant fitxers grans…
+en: Looking for large files…
+es: Buscando archivos grandes…
+fr: Recherche des gros fichiers…
+de: Große Dateien werden gesucht …
+it: Ricerca dei file grandi…
+pt: Procurando arquivos grandes…
+
+ca: Buscant fitxers relacionats…
+en: Looking for related files…
+es: Buscando archivos relacionados…
+fr: Recherche des fichiers associés…
+de: Zugehörige Dateien werden gesucht …
+it: Ricerca dei file correlati…
+pt: Procurando arquivos relacionados…
+
+ca: Buscant residus d'apps desinstal·lades…
+en: Looking for leftovers from uninstalled apps…
+es: Buscando restos de apps desinstaladas…
+fr: Recherche des restes d'apps désinstallées…
+de: Reste deinstallierter Apps werden gesucht …
+it: Ricerca dei residui di app disinstallate…
+pt: Procurando restos de apps desinstalados…
+
+ca: CPU
+en: CPU
+es: CPU
+fr: CPU
+de: CPU
+it: CPU
+pt: CPU
+
+ca: Cal tenir Xcode instal·lat.
+en: Requires Xcode.
+es: Requiere tener Xcode instalado.
+fr: Xcode doit être installé.
+de: Xcode muss installiert sein.
+it: Serve Xcode installato.
+pt: É preciso ter o Xcode instalado.
+
+ca: Calculant mides…
+en: Calculating sizes…
+es: Calculando tamaños…
+fr: Calcul des tailles…
+de: Größen werden berechnet …
+it: Calcolo delle dimensioni…
+pt: Calculando tamanhos…
+
+ca: Cancel·lat per l'usuari.
+en: Cancelled by the user.
+es: Cancelado por el usuario.
+fr: Annulé par l'utilisateur.
+de: Vom Benutzer abgebrochen.
+it: Annullato dall'utente.
+pt: Cancelado pelo usuário.
+
+ca: Cap duplicat
+en: No duplicates
+es: Ningún duplicado
+fr: Aucun doublon
+de: Keine Duplikate
+it: Nessun duplicato
+pt: Nenhum duplicado
+
+ca: Cap element d'inici de tercers
+en: No third-party login items
+es: Ningún ítem de inicio de terceros
+fr: Aucun élément d'ouverture tiers
+de: Keine Anmeldeobjekte von Drittanbietern
+it: Nessun elemento di login di terze parti
+pt: Nenhum item de início de terceiros
+
+ca: Carpeta buida
+en: Empty folder
+es: Carpeta vacía
+fr: Dossier vide
+de: Leerer Ordner
+it: Cartella vuota
+pt: Pasta vazia
+
+ca: Carpeta d'inici
+en: Home folder
+es: Carpeta de inicio
+fr: Dossier de départ
+de: Benutzerordner
+it: Cartella Inizio
+pt: Pasta de início
+
+ca: Carregant
+en: Charging
+es: Cargando
+fr: En charge
+de: Wird geladen
+it: In carica
+pt: Carregando
+
+ca: Carregat
+en: Loaded
+es: Cargado
+fr: Chargé
+de: Geladen
+it: Caricato
+pt: Carregado
+
+ca: Cerca apps
+en: Search apps
+es: Buscar apps
+fr: Rechercher des apps
+de: Apps suchen
+it: Cerca app
+pt: Buscar apps
+
+ca: Com va el Mac ara mateix: memòria, processador, bateria i els processos que més gasten.
+en: How your Mac is doing right now: memory, processor, battery and the processes using the most.
+es: Cómo va el Mac ahora mismo: memoria, procesador, batería y los procesos que más consumen.
+fr: L'état de votre Mac en ce moment : mémoire, processeur, batterie et les processus les plus gourmands.
+de: So geht es deinem Mac gerade: Arbeitsspeicher, Prozessor, Batterie und die Prozesse, die am meisten verbrauchen.
+it: Come va il Mac in questo momento: memoria, processore, batteria e i processi che consumano di più.
+pt: Como o Mac está agora: memória, processador, bateria e os processos que mais consomem.
+
+ca: Comparant fitxers… %ld de %ld
+en: Comparing files… %ld of %ld
+es: Comparando archivos… %ld de %ld
+fr: Comparaison des fichiers… %ld sur %ld
+de: Dateien werden verglichen … %ld von %ld
+it: Confronto dei file… %ld di %ld
+pt: Comparando arquivos… %ld de %ld
+
+ca: Connectat
+en: Plugged in
+es: Conectado
+fr: Branché
+de: Am Netzteil
+it: Collegato
+pt: Conectado
+
+ca: Contenidors
+en: Containers
+es: Contenedores
+fr: Conteneurs
+de: Container
+it: Contenitori
+pt: Contêineres
+
+ca: Contenidors de grup
+en: Group containers
+es: Contenedores de grupo
+fr: Conteneurs de groupe
+de: Gruppencontainer
+it: Contenitori di gruppo
+pt: Contêineres de grupo
+
+ca: Conté les compilacions que has publicat.
+en: Contains the builds you've published.
+es: Contiene las compilaciones que has publicado.
+fr: Contient les builds que vous avez publiés.
+de: Enthält die Builds, die du veröffentlicht hast.
+it: Contiene le build che hai pubblicato.
+pt: Contém as compilações que você publicou.
+
+ca: Copia el camí
+en: Copy path
+es: Copiar la ruta
+fr: Copier le chemin
+de: Pfad kopieren
+it: Copia il percorso
+pt: Copiar caminho
+
+ca: Crítica
+en: Critical
+es: Crítica
+fr: Critique
+de: Kritisch
+it: Critica
+pt: Crítica
+
+ca: Càrrega 1/5/15 min: %@ · %ld nuclis · Encès fa %@
+en: Load 1/5/15 min: %@ · %ld cores · Up for %@
+es: Carga 1/5/15 min: %@ · %ld núcleos · Encendido hace %@
+fr: Charge 1/5/15 min : %@ · %ld cœurs · Allumé depuis %@
+de: Last 1/5/15 Min.: %@ · %ld Kerne · Läuft seit %@
+it: Carico 1/5/15 min: %@ · %ld core · Acceso da %@
+pt: Carga 1/5/15 min: %@ · %ld núcleos · Ligado há %@
+
+ca: Còpia de seguretat
+en: Backup
+es: Copia de seguridad
+fr: Sauvegarde
+de: Backup
+it: Backup
+pt: Backup
+
+ca: Còpia de seguretat de %@. Abans d'esborrar-la, comprova que tens una còpia a iCloud o que ja no la necessites.
+en: Backup of %@. Before deleting it, make sure you have a copy in iCloud or no longer need it.
+es: Copia de seguridad de %@. Antes de eliminarla, comprueba que tienes una copia en iCloud o que ya no la necesitas.
+fr: Sauvegarde de %@. Avant de la supprimer, vérifiez que vous en avez une copie sur iCloud ou que vous n'en avez plus besoin.
+de: Backup von %@. Prüfe vor dem Löschen, ob du ein Backup in iCloud hast oder es nicht mehr brauchst.
+it: Backup di %@. Prima di eliminarlo, verifica di averne una copia su iCloud o di non averne più bisogno.
+pt: Backup de %@. Antes de apagá-lo, confira se você tem uma cópia no iCloud ou se não precisa mais dele.
+
+ca: Còpia temporal d'un adjunt. El correu original el conserva.
+en: Temporary copy of an attachment. The original email keeps it.
+es: Copia temporal de un adjunto. El correo original lo conserva.
+fr: Copie temporaire d'une pièce jointe. L'e-mail d'origine la conserve.
+de: Temporäre Kopie eines Anhangs. Die ursprüngliche E-Mail behält ihn.
+it: Copia temporanea di un allegato. L'email originale lo conserva.
+pt: Cópia temporária de um anexo. O e-mail original o mantém.
+
+ca: Còpies de l'iPhone
+en: iPhone Backups
+es: Copias del iPhone
+fr: Sauvegardes de l'iPhone
+de: iPhone-Backups
+it: Backup dell'iPhone
+pt: Backups do iPhone
+
+ca: Còpies de seguretat d'iPhone i iPad fetes amb el Finder. Revisa-les: poden ser l'única còpia d'un dispositiu.
+en: iPhone and iPad backups made with the Finder. Check them first: they may be a device's only backup.
+es: Copias de seguridad de iPhone y iPad hechas con el Finder. Revísalas: pueden ser la única copia de un dispositivo.
+fr: Sauvegardes d'iPhone et d'iPad faites avec le Finder. Vérifiez-les : ce peut être la seule sauvegarde d'un appareil.
+de: Mit dem Finder erstellte Backups von iPhone und iPad. Prüfe sie: Es kann das einzige Backup eines Geräts sein.
+it: Backup di iPhone e iPad fatti con il Finder. Controllali: potrebbero essere l'unica copia di un dispositivo.
+pt: Backups de iPhone e iPad feitos com o Finder. Confira-os: podem ser a única cópia de um dispositivo.
+
+ca: Còpies dels adjunts que has obert des de Mail. Els correus i els adjunts originals no es toquen.
+en: Copies of attachments you opened from Mail. Your emails and the original attachments aren't touched.
+es: Copias de los adjuntos que has abierto desde Mail. Los correos y los adjuntos originales no se tocan.
+fr: Copies des pièces jointes ouvertes depuis Mail. Les e-mails et les pièces jointes d'origine ne sont pas modifiés.
+de: Kopien von Anhängen, die du in Mail geöffnet hast. E-Mails und Originalanhänge bleiben unberührt.
+it: Copie degli allegati aperti da Mail. Le email e gli allegati originali non vengono toccati.
+pt: Cópias dos anexos que você abriu no Mail. Os e-mails e os anexos originais não são alterados.
+
+ca: Dades derivades d'Xcode, simuladors i memòries cau d'eines.
+en: Xcode derived data, simulators and developer tool caches.
+es: Datos derivados de Xcode, simuladores y cachés de herramientas.
+fr: Données dérivées d'Xcode, simulateurs et caches d'outils.
+de: Abgeleitete Daten von Xcode, Simulatoren und Caches von Entwicklertools.
+it: Dati derivati di Xcode, simulatori e cache degli strumenti.
+pt: Dados derivados do Xcode, simuladores e caches de ferramentas.
+
+ca: Dades web
+en: Web data
+es: Datos web
+fr: Données web
+de: Webdaten
+it: Dati web
+pt: Dados da web
+
+ca: De cada grup sempre se'n conserva com a mínim una còpia. Ho podràs recuperar des de la paperera.
+en: At least one copy of each group is always kept. You can recover everything from the Trash.
+es: De cada grupo siempre se conserva como mínimo una copia. Podrás recuperarlo desde la Papelera.
+fr: Au moins une copie de chaque groupe est toujours conservée. Vous pourrez tout récupérer depuis la corbeille.
+de: Von jeder Gruppe bleibt immer mindestens eine Kopie erhalten. Du kannst alles aus dem Papierkorb wiederherstellen.
+it: Di ogni gruppo si conserva sempre almeno una copia. Potrai recuperare tutto dal Cestino.
+pt: De cada grupo sempre fica pelo menos uma cópia. Você poderá recuperar tudo do Lixo.
+
+ca: Desactiva
+en: Disable
+es: Desactivar
+fr: Désactiver
+de: Deaktivieren
+it: Disattiva
+pt: Desativar
+
+ca: Desenvolupament
+en: Developer
+es: Desarrollo
+fr: Développement
+de: Entwicklung
+it: Sviluppo
+pt: Desenvolvimento
+
+ca: Desinstal·la
+en: Uninstall
+es: Desinstalar
+fr: Désinstaller
+de: Deinstallieren
+it: Disinstalla
+pt: Desinstalar
+
+ca: Desinstal·lador
+en: Uninstaller
+es: Desinstalador
+fr: Désinstalleur
+de: Deinstallation
+it: Disinstallazione
+pt: Desinstalador
+
+ca: Desmarca-ho tot
+en: Deselect all
+es: Desmarcar todo
+fr: Tout désélectionner
+de: Alle abwählen
+it: Deseleziona tutto
+pt: Desmarcar tudo
+
+ca: Disc
+en: Disk
+es: Disco
+fr: Disque
+de: Volume
+it: Disco
+pt: Disco
+
+ca: Dispositiu desconegut
+en: Unknown device
+es: Dispositivo desconocido
+fr: Appareil inconnu
+de: Unbekanntes Gerät
+it: Dispositivo sconosciuto
+pt: Dispositivo desconhecido
+
+ca: Dona a Neteja accés complet al disc
+en: Give Neteja Full Disk Access
+es: Da a Neteja acceso total al disco
+fr: Accordez à Neteja l'accès complet au disque
+de: Gib Neteja Festplattenvollzugriff
+it: Concedi a Neteja l'accesso completo al disco
+pt: Dê ao Neteja Acesso Total ao Disco
+
+ca: Duplicats
+en: Duplicates
+es: Duplicados
+fr: Doublons
+de: Duplikate
+it: Duplicati
+pt: Duplicados
+
+ca: El Mac està fent servir molta memòria d'intercanvi (%@). Tanca apps que no facis servir o reinicia el Mac.
+en: Your Mac is using a lot of swap (%@). Quit apps you're not using or restart your Mac.
+es: El Mac está usando mucha memoria de intercambio (%@). Cierra las apps que no uses o reinicia el Mac.
+fr: Votre Mac utilise beaucoup de mémoire d'échange (%@). Quittez les apps inutilisées ou redémarrez le Mac.
+de: Dein Mac nutzt viel Auslagerungsspeicher (%@). Beende Apps, die du nicht brauchst, oder starte den Mac neu.
+it: Il Mac sta usando molta memoria di swap (%@). Chiudi le app che non usi o riavvia il Mac.
+pt: O Mac está usando muita memória de troca (%@). Encerre os apps que você não usa ou reinicie o Mac.
+
+ca: El mateix fabricant té altres apps o eines instal·lades (%@). Comprova que no sigui d'una app que encara fas servir.
+en: The same developer has other apps or tools installed (%@). Make sure it doesn't belong to an app you still use.
+es: El mismo fabricante tiene otras apps o herramientas instaladas (%@). Comprueba que no sea de una app que todavía usas.
+fr: Le même éditeur a d'autres apps ou outils installés (%@). Vérifiez que cela n'appartient pas à une app que vous utilisez encore.
+de: Derselbe Hersteller hat andere Apps oder Tools installiert (%@). Prüfe, dass es nicht zu einer App gehört, die du noch nutzt.
+it: Lo stesso sviluppatore ha altre app o strumenti installati (%@). Verifica che non appartenga a un'app che usi ancora.
+pt: O mesmo desenvolvedor tem outros apps ou ferramentas instalados (%@). Confira se não é de um app que você ainda usa.
+
+ca: El processador va molt carregat. Mira quins processos fan servir més CPU.
+en: The processor is under heavy load. Check which processes are using the most CPU.
+es: El procesador va muy cargado. Mira qué procesos usan más CPU.
+fr: Le processeur est très chargé. Regardez quels processus utilisent le plus de CPU.
+de: Der Prozessor ist stark ausgelastet. Sieh nach, welche Prozesse am meisten CPU nutzen.
+it: Il processore è molto carico. Controlla quali processi usano più CPU.
+pt: O processador está muito carregado. Veja quais processos usam mais CPU.
+
+ca: El teu Mac està net
+en: Your Mac is clean
+es: Tu Mac está limpio
+fr: Votre Mac est propre
+de: Dein Mac ist sauber
+it: Il tuo Mac è pulito
+pt: Seu Mac está limpo
+
+ca: Elements d'inici
+en: Login Items
+es: Ítems de inicio
+fr: Éléments d'ouverture
+de: Anmeldeobjekte
+it: Elementi di login
+pt: Itens de Início
+
+ca: Els elements marcats «Revisa» no se seleccionen sols: comprova'ls abans.
+en: Items marked “Review” are never selected automatically: check them first.
+es: Los elementos marcados «Revisar» no se seleccionan solos: compruébalos antes.
+fr: Les éléments marqués « À vérifier » ne sont jamais sélectionnés automatiquement : vérifiez-les d'abord.
+de: Mit „Prüfen“ markierte Objekte werden nie automatisch ausgewählt: Prüfe sie zuerst.
+it: Gli elementi contrassegnati «Verifica» non vengono selezionati da soli: controllali prima.
+pt: Os itens marcados “Revisar” não são selecionados sozinhos: confira-os antes.
+
+ca: Els fitxers més grans de la teva carpeta d'inici (sense ~/Library). Les biblioteques de Fotos i les apps compten com un sol element.
+en: The largest files in your home folder (excluding ~/Library). Photos libraries and apps count as a single item.
+es: Los archivos más grandes de tu carpeta de inicio (sin ~/Library). Las fototecas y las apps cuentan como un solo elemento.
+fr: Les plus gros fichiers de votre dossier de départ (hors ~/Library). Les photothèques et les apps comptent comme un seul élément.
+de: Die größten Dateien in deinem Benutzerordner (ohne ~/Library). Fotomediatheken und Apps zählen als ein Objekt.
+it: I file più grandi della tua cartella Inizio (senza ~/Library). Le librerie di Foto e le app contano come un solo elemento.
+pt: Os maiores arquivos da sua pasta de início (sem ~/Library). Fototecas e apps contam como um único item.
+
+ca: En ús
+en: In use
+es: En uso
+fr: En cours d'utilisation
+de: In Gebrauch
+it: In uso
+pt: Em uso
+
+ca: Encara no s'ha buscat
+en: Not searched yet
+es: Todavía no se ha buscado
+fr: Pas encore recherché
+de: Noch nicht gesucht
+it: Ricerca non ancora fatta
+pt: Ainda não foi feita a busca
+
+ca: Encès fa %@
+en: Up for %@
+es: Encendido hace %@
+fr: Allumé depuis %@
+de: Läuft seit %@
+it: Acceso da %@
+pt: Ligado há %@
+
+ca: Es demanarà a l'app que es tanqui com si triessis Sortir al menú. Si hi tens canvis sense desar, l'app te'ls demanarà.
+en: The app will be asked to quit as if you chose Quit from its menu. If you have unsaved changes, the app will ask you about them.
+es: Se pedirá a la app que se cierre como si eligieras Salir en el menú. Si tienes cambios sin guardar, la app te preguntará.
+fr: L'app sera invitée à se fermer comme si vous choisissiez Quitter dans le menu. Si des modifications ne sont pas enregistrées, l'app vous le demandera.
+de: Die App wird gebeten, sich zu beenden, als hättest du „Beenden“ im Menü gewählt. Bei ungesicherten Änderungen fragt dich die App.
+it: Verrà chiesto all'app di chiudersi come se scegliessi Esci dal menu. Se hai modifiche non salvate, l'app te lo chiederà.
+pt: O app será solicitado a encerrar como se você escolhesse Encerrar no menu. Se houver alterações não salvas, o app perguntará.
+
+ca: Es podrien alliberar %@
+en: %@ could be freed
+es: Se podrían liberar %@
+fr: %@ pourraient être libérés
+de: %@ könnten freigegeben werden
+it: Si potrebbero liberare %@
+pt: Seria possível liberar %@
+
+ca: Es reiniciaran el Dock i el Finder. Les finestres del Finder es tornaran a obrir.
+en: The Dock and the Finder will restart. Finder windows will reopen.
+es: Se reiniciarán el Dock y el Finder. Las ventanas del Finder se volverán a abrir.
+fr: Le Dock et le Finder vont redémarrer. Les fenêtres du Finder se rouvriront.
+de: Dock und Finder werden neu gestartet. Finder-Fenster werden wieder geöffnet.
+it: Il Dock e il Finder verranno riavviati. Le finestre del Finder si riapriranno.
+pt: O Dock e o Finder serão reiniciados. As janelas do Finder serão reabertas.
+
+ca: Es torna a baixar en connectar un dispositiu.
+en: Downloaded again when you connect a device.
+es: Se vuelve a descargar al conectar un dispositivo.
+fr: Retéléchargé lorsque vous connectez un appareil.
+de: Wird beim Verbinden eines Geräts neu geladen.
+it: Viene riscaricato quando colleghi un dispositivo.
+pt: É baixado de novo quando você conecta um dispositivo.
+
+ca: Es torna a generar en compilar.
+en: Regenerated when you build.
+es: Se vuelve a generar al compilar.
+fr: Régénéré lors de la compilation.
+de: Wird beim Kompilieren neu erzeugt.
+it: Viene rigenerato durante la compilazione.
+pt: É gerado de novo ao compilar.
+
+ca: Esborra els dispositius del simulador d'iOS que fan servir versions d'iOS que ja no tens instal·lades.
+en: Deletes iOS Simulator devices that use iOS versions you no longer have installed.
+es: Elimina los dispositivos del simulador de iOS que usan versiones de iOS que ya no tienes instaladas.
+fr: Supprime les appareils du simulateur iOS qui utilisent des versions d'iOS que vous n'avez plus.
+de: Löscht Geräte im iOS-Simulator, die iOS-Versionen nutzen, die nicht mehr installiert sind.
+it: Elimina i dispositivi del simulatore iOS che usano versioni di iOS non più installate.
+pt: Apaga os dispositivos do simulador de iOS que usam versões do iOS que você não tem mais instaladas.
+
+ca: Esborra simuladors no disponibles
+en: Delete unavailable simulators
+es: Eliminar simuladores no disponibles
+fr: Supprimer les simulateurs indisponibles
+de: Nicht verfügbare Simulatoren löschen
+it: Elimina i simulatori non disponibili
+pt: Apagar simuladores indisponíveis
+
+ca: Esborra versions antigues i baixades de Homebrew i les dependències que ja no fa servir cap programa.
+en: Removes old Homebrew versions and downloads, and dependencies no program uses anymore.
+es: Elimina versiones antiguas y descargas de Homebrew y las dependencias que ya no usa ningún programa.
+fr: Supprime les anciennes versions et téléchargements de Homebrew et les dépendances qui ne servent plus.
+de: Entfernt alte Homebrew-Versionen und Downloads sowie Abhängigkeiten, die kein Programm mehr nutzt.
+it: Elimina le versioni vecchie e i download di Homebrew e le dipendenze che nessun programma usa più.
+pt: Apaga versões antigas e downloads do Homebrew e as dependências que nenhum programa usa mais.
+
+ca: Espai
+en: Space
+es: Espacio
+fr: Espace
+de: Speicher
+it: Spazio
+pt: Espaço
+
+ca: Espai de disc que fa servir el Mac quan s'acaba la memòria.
+en: Disk space your Mac uses when it runs out of memory.
+es: Espacio de disco que usa el Mac cuando se queda sin memoria.
+fr: Espace disque utilisé par le Mac quand la mémoire est pleine.
+de: Speicherplatz, den der Mac nutzt, wenn der Arbeitsspeicher voll ist.
+it: Spazio su disco che il Mac usa quando finisce la memoria.
+pt: Espaço em disco que o Mac usa quando a memória acaba.
+
+ca: Estat desat
+en: Saved state
+es: Estado guardado
+fr: État enregistré
+de: Gesicherter Status
+it: Stato salvato
+pt: Estado salvo
+
+ca: Estat: activat
+en: Status: on
+es: Estado: activado
+fr: État : activé
+de: Status: aktiviert
+it: Stato: attivato
+pt: Estado: ativado
+
+ca: Estat: desactivat
+en: Status: off
+es: Estado: desactivado
+fr: État : désactivé
+de: Status: deaktiviert
+it: Stato: disattivato
+pt: Estado: desativado
+
+ca: Executa
+en: Run
+es: Ejecutar
+fr: Exécuter
+de: Ausführen
+it: Esegui
+pt: Executar
+
+ca: Fa %ld dies que no reinicies el Mac. Reinicia'l: allibera memòria i aplica actualitzacions pendents.
+en: You haven't restarted your Mac in %ld days. Restart it: it frees memory and applies pending updates.
+es: Hace %ld días que no reinicias el Mac. Reinícialo: libera memoria y aplica actualizaciones pendientes.
+fr: Vous n'avez pas redémarré votre Mac depuis %ld jours. Redémarrez-le : cela libère la mémoire et applique les mises à jour en attente.
+de: Du hast deinen Mac seit %ld Tagen nicht neu gestartet. Starte ihn neu: Das gibt Speicher frei und installiert ausstehende Updates.
+it: Sono %ld giorni che non riavvii il Mac. Riavvialo: libera memoria e applica gli aggiornamenti in sospeso.
+pt: Faz %ld dias que você não reinicia o Mac. Reinicie: isso libera memória e aplica atualizações pendentes.
+
+ca: Fent inventari de les apps instal·lades…
+en: Taking inventory of installed apps…
+es: Haciendo inventario de las apps instaladas…
+fr: Inventaire des apps installées…
+de: Installierte Apps werden erfasst …
+it: Inventario delle app installate…
+pt: Fazendo inventário dos apps instalados…
+
+ca: Fet.
+en: Done.
+es: Hecho.
+fr: Terminé.
+de: Fertig.
+it: Fatto.
+pt: Pronto.
+
+ca: Fitxers grans
+en: Large Files
+es: Archivos grandes
+fr: Gros fichiers
+de: Große Dateien
+it: File grandi
+pt: Arquivos grandes
+
+ca: Fitxers grans i antics
+en: Large and old files
+es: Archivos grandes y antiguos
+fr: Fichiers volumineux et anciens
+de: Große und alte Dateien
+it: File grandi e vecchi
+pt: Arquivos grandes e antigos
+
+ca: Fitxers i carpetes que han deixat apps que ja no tens instal·lades.
+en: Files and folders left behind by apps you no longer have installed.
+es: Archivos y carpetas que han dejado apps que ya no tienes instaladas.
+fr: Fichiers et dossiers laissés par des apps que vous n'avez plus.
+de: Dateien und Ordner, die von nicht mehr installierten Apps übrig sind.
+it: File e cartelle lasciati da app che non hai più installate.
+pt: Arquivos e pastas deixados por apps que você não tem mais instalados.
+
+ca: Fitxers idèntics (mateix contingut) d'1 MB o més a Escriptori, Documents, Baixades, Pel·lícules i Música. Es marquen totes les còpies menys la més antiga.
+en: Identical files (same content) of 1 MB or more in Desktop, Documents, Downloads, Movies and Music. Every copy except the oldest is selected.
+es: Archivos idénticos (mismo contenido) de 1 MB o más en Escritorio, Documentos, Descargas, Películas y Música. Se marcan todas las copias menos la más antigua.
+fr: Fichiers identiques (même contenu) de 1 Mo ou plus dans Bureau, Documents, Téléchargements, Vidéos et Musique. Toutes les copies sauf la plus ancienne sont sélectionnées.
+de: Identische Dateien (gleicher Inhalt) ab 1 MB in Schreibtisch, Dokumente, Downloads, Filme und Musik. Alle Kopien außer der ältesten werden ausgewählt.
+it: File identici (stesso contenuto) da 1 MB in su in Scrivania, Documenti, Download, Filmati e Musica. Si selezionano tutte le copie tranne la più vecchia.
+pt: Arquivos idênticos (mesmo conteúdo) de 1 MB ou mais em Mesa, Documentos, Downloads, Filmes e Música. Todas as cópias são marcadas, menos a mais antiga.
+
+ca: Fitxers relacionats
+en: Related files
+es: Archivos relacionados
+fr: Fichiers associés
+de: Zugehörige Dateien
+it: File correlati
+pt: Arquivos relacionados
+
+ca: Fitxers temporals que les apps tornen a crear quan els necessiten.
+en: Temporary files that apps recreate when they need them.
+es: Archivos temporales que las apps vuelven a crear cuando los necesitan.
+fr: Fichiers temporaires que les apps recréent quand elles en ont besoin.
+de: Temporäre Dateien, die Apps bei Bedarf neu erstellen.
+it: File temporanei che le app ricreano quando servono.
+pt: Arquivos temporários que os apps recriam quando precisam.
+
+ca: Força la sortida
+en: Force Quit
+es: Forzar salida
+fr: Forcer à quitter
+de: Sofort beenden
+it: Uscita forzata
+pt: Forçar Encerrar
+
+ca: Força la sortida…
+en: Force Quit…
+es: Forzar salida…
+fr: Forcer à quitter…
+de: Sofort beenden …
+it: Uscita forzata…
+pt: Forçar Encerrar…
+
+ca: Galetes
+en: Cookies
+es: Cookies
+fr: Cookies
+de: Cookies
+it: Cookie
+pt: Cookies
+
+ca: General
+en: General
+es: General
+fr: Général
+de: Allgemein
+it: Generale
+pt: Geral
+
+ca: Gradle · Memòria cau
+en: Gradle · Cache
+es: Gradle · Caché
+fr: Gradle · Cache
+de: Gradle · Cache
+it: Gradle · Cache
+pt: Gradle · Cache
+
+ca: Ho podràs recuperar des de la paperera fins que la buidis.
+en: You can recover it from the Trash until you empty it.
+es: Podrás recuperarlo desde la Papelera hasta que la vacíes.
+fr: Vous pourrez le récupérer depuis la corbeille tant que vous ne la videz pas.
+de: Du kannst es aus dem Papierkorb wiederherstellen, bis du ihn entleerst.
+it: Potrai recuperarlo dal Cestino finché non lo svuoti.
+pt: Você poderá recuperar do Lixo até esvaziá-lo.
+
+ca: Homebrew no està instal·lat.
+en: Homebrew isn't installed.
+es: Homebrew no está instalado.
+fr: Homebrew n'est pas installé.
+de: Homebrew ist nicht installiert.
+it: Homebrew non è installato.
+pt: O Homebrew não está instalado.
+
+ca: Identificat només pel nom de la carpeta: no hi ha cap app instal·lada que es digui «%@».
+en: Identified by folder name only: there's no installed app called “%@”.
+es: Identificado solo por el nombre de la carpeta: no hay ninguna app instalada que se llame «%@».
+fr: Identifié uniquement par le nom du dossier : aucune app installée ne s'appelle « %@ ».
+de: Nur über den Ordnernamen erkannt: Es ist keine App namens „%@“ installiert.
+it: Identificato solo dal nome della cartella: non c'è nessuna app installata chiamata «%@».
+pt: Identificado só pelo nome da pasta: não há nenhum app instalado chamado “%@”.
+
+ca: Imatges de disc (.dmg), paquets (.pkg, .xip) i .zip d'apps que queden a Baixades un cop instal·lades.
+en: Disk images (.dmg), packages (.pkg, .xip) and app .zip files left in Downloads after installing.
+es: Imágenes de disco (.dmg), paquetes (.pkg, .xip) y .zip de apps que quedan en Descargas una vez instaladas.
+fr: Images disque (.dmg), paquets (.pkg, .xip) et .zip d'apps restés dans Téléchargements après installation.
+de: Disk-Images (.dmg), Pakete (.pkg, .xip) und App-.zip-Dateien, die nach der Installation in Downloads liegen.
+it: Immagini disco (.dmg), pacchetti (.pkg, .xip) e .zip di app rimasti in Download dopo l'installazione.
+pt: Imagens de disco (.dmg), pacotes (.pkg, .xip) e .zip de apps que ficam em Downloads depois de instalados.
+
+ca: Informes d'errors
+en: Crash reports
+es: Informes de errores
+fr: Rapports d'erreur
+de: Absturzberichte
+it: Rapporti di errore
+pt: Relatórios de erros
+
+ca: Inici
+en: Home
+es: Inicio
+fr: Départ
+de: Benutzerordner
+it: Inizio
+pt: Início
+
+ca: Instal·lador baixat. Si ja has instal·lat l'app, no el necessites.
+en: Downloaded installer. If you've already installed the app, you don't need it.
+es: Instalador descargado. Si ya has instalado la app, no lo necesitas.
+fr: Programme d'installation téléchargé. Si l'app est déjà installée, vous n'en avez plus besoin.
+de: Geladenes Installationsprogramm. Wenn die App schon installiert ist, brauchst du es nicht.
+it: Programma di installazione scaricato. Se hai già installato l'app, non ti serve.
+pt: Instalador baixado. Se você já instalou o app, não precisa dele.
+
+ca: Instal·ladors
+en: Installers
+es: Instaladores
+fr: Programmes d'installation
+de: Installationsprogramme
+it: Programmi di installazione
+pt: Instaladores
+
+ca: Ja tens l'app instal·lada: l'instal·lador no cal.
+en: The app is already installed: you don't need the installer.
+es: Ya tienes la app instalada: el instalador no hace falta.
+fr: L'app est déjà installée : le programme d'installation est inutile.
+de: Die App ist schon installiert: Das Installationsprogramm wird nicht gebraucht.
+it: L'app è già installata: il programma di installazione non serve.
+pt: O app já está instalado: o instalador não é necessário.
+
+ca: L'app es tancarà a l'instant i es perdran els canvis que no hagis desat.
+en: The app will quit immediately and any unsaved changes will be lost.
+es: La app se cerrará al instante y se perderán los cambios que no hayas guardado.
+fr: L'app se fermera immédiatement et les modifications non enregistrées seront perdues.
+de: Die App wird sofort beendet und ungesicherte Änderungen gehen verloren.
+it: L'app si chiuderà subito e le modifiche non salvate andranno perse.
+pt: O app será encerrado na hora e as alterações não salvas serão perdidas.
+
+ca: L'app està oberta. Tanca-la abans de netejar-ne la memòria cau.
+en: The app is open. Quit it before cleaning its cache.
+es: La app está abierta. Ciérrala antes de limpiar su caché.
+fr: L'app est ouverte. Quittez-la avant de nettoyer son cache.
+de: Die App ist geöffnet. Beende sie, bevor du ihren Cache bereinigst.
+it: L'app è aperta. Chiudila prima di pulirne la cache.
+pt: O app está aberto. Encerre-o antes de limpar o cache.
+
+ca: L'app i %ld fitxer relacionat (%@) es mouran a la paperera. Si l'app és de l'App Store o del sistema, potser et demanarà la contrasenya.
+en: The app and %ld related file (%@) will be moved to the Trash. If the app is from the App Store or the system, you may be asked for your password.
+es: La app y %ld archivo relacionado (%@) se trasladarán a la Papelera. Si la app es del App Store o del sistema, puede que te pida la contraseña.
+fr: L'app et %ld fichier associé (%@) seront placés dans la corbeille. Si l'app vient de l'App Store ou du système, votre mot de passe peut être demandé.
+de: Die App und %ld zugehörige Datei (%@) werden in den Papierkorb gelegt. Ist die App aus dem App Store oder vom System, wirst du eventuell nach deinem Passwort gefragt.
+it: L'app e %ld file correlato (%@) verranno spostati nel Cestino. Se l'app è dell'App Store o del sistema, potrebbe chiederti la password.
+pt: O app e %ld arquivo relacionado (%@) serão movidos para o Lixo. Se o app for da App Store ou do sistema, talvez a senha seja solicitada.
+
+ca: L'app i %ld fitxer relacionat · es mouran a la paperera
+en: The app and %ld related file · will be moved to the Trash
+es: La app y %ld archivo relacionado · se trasladarán a la Papelera
+fr: L'app et %ld fichier associé · seront placés dans la corbeille
+de: Die App und %ld zugehörige Datei · werden in den Papierkorb gelegt
+it: L'app e %ld file correlato · verranno spostati nel Cestino
+pt: O app e %ld arquivo relacionado · serão movidos para o Lixo
+
+ca: L'app i %ld fitxers relacionats (%@) es mouran a la paperera. Si l'app és de l'App Store o del sistema, potser et demanarà la contrasenya.
+en: The app and %ld related files (%@) will be moved to the Trash. If the app is from the App Store or the system, you may be asked for your password.
+es: La app y %ld archivos relacionados (%@) se trasladarán a la Papelera. Si la app es del App Store o del sistema, puede que te pida la contraseña.
+fr: L'app et %ld fichiers associés (%@) seront placés dans la corbeille. Si l'app vient de l'App Store ou du système, votre mot de passe peut être demandé.
+de: Die App und %ld zugehörige Dateien (%@) werden in den Papierkorb gelegt. Ist die App aus dem App Store oder vom System, wirst du eventuell nach deinem Passwort gefragt.
+it: L'app e %ld file correlati (%@) verranno spostati nel Cestino. Se l'app è dell'App Store o del sistema, potrebbe chiederti la password.
+pt: O app e %ld arquivos relacionados (%@) serão movidos para o Lixo. Se o app for da App Store ou do sistema, talvez a senha seja solicitada.
+
+ca: L'app i %ld fitxers relacionats · es mouran a la paperera
+en: The app and %ld related files · will be moved to the Trash
+es: La app y %ld archivos relacionados · se trasladarán a la Papelera
+fr: L'app et %ld fichiers associés · seront placés dans la corbeille
+de: Die App und %ld zugehörige Dateien · werden in den Papierkorb gelegt
+it: L'app e %ld file correlati · verranno spostati nel Cestino
+pt: O app e %ld arquivos relacionados · serão movidos para o Lixo
+
+ca: La CPU es mesura com `ps`: 100% equival a un nucli sencer.
+en: CPU is measured like `ps`: 100% equals one full core.
+es: La CPU se mide como `ps`: 100% equivale a un núcleo entero.
+fr: Le CPU est mesuré comme `ps` : 100% correspond à un cœur entier.
+de: Die CPU wird wie bei `ps` gemessen: 100% entspricht einem ganzen Kern.
+it: La CPU si misura come `ps`: 100% equivale a un core intero.
+pt: A CPU é medida como no `ps`: 100% equivale a um núcleo inteiro.
+
+ca: La bateria conserva el %ld%% de la capacitat original. Potser convé revisar-la.
+en: The battery keeps %ld%% of its original capacity. It may be worth having it checked.
+es: La batería conserva el %ld%% de la capacidad original. Puede que convenga revisarla.
+fr: La batterie conserve %ld %% de sa capacité d'origine. Il serait peut-être bon de la faire vérifier.
+de: Die Batterie hat noch %ld %% ihrer ursprünglichen Kapazität. Eine Überprüfung könnte sinnvoll sein.
+it: La batteria conserva il %ld%% della capacità originale. Forse conviene farla controllare.
+pt: A bateria mantém %ld%% da capacidade original. Talvez seja bom verificá-la.
+
+ca: La paperera conté fotos o vídeos, o no s'ha pogut revisar. Neteja no l'ha buidada: fes-ho tu des del Finder si n'estàs segur.
+en: The Trash contains photos or videos, or couldn't be checked. Neteja didn't empty it: do it yourself from the Finder if you're sure.
+es: La Papelera contiene fotos o vídeos, o no se ha podido revisar. Neteja no la ha vaciado: hazlo tú desde el Finder si estás seguro.
+fr: La corbeille contient des photos ou des vidéos, ou n'a pas pu être vérifiée. Neteja ne l'a pas vidée : faites-le depuis le Finder si vous êtes sûr.
+de: Der Papierkorb enthält Fotos oder Videos oder konnte nicht geprüft werden. Neteja hat ihn nicht entleert: Mach das selbst im Finder, wenn du sicher bist.
+it: Il Cestino contiene foto o video, oppure non è stato possibile controllarlo. Neteja non l'ha svuotato: fallo tu dal Finder se ne sei sicuro.
+pt: O Lixo contém fotos ou vídeos, ou não pôde ser verificado. O Neteja não o esvaziou: faça isso você mesmo no Finder se tiver certeza.
+
+ca: La primera vegada macOS et demanarà permís per accedir a Baixades.
+en: The first time, macOS will ask for permission to access Downloads.
+es: La primera vez, macOS te pedirá permiso para acceder a Descargas.
+fr: La première fois, macOS vous demandera l'autorisation d'accéder à Téléchargements.
+de: Beim ersten Mal fragt macOS nach der Erlaubnis, auf Downloads zuzugreifen.
+it: La prima volta macOS ti chiederà il permesso di accedere a Download.
+pt: Na primeira vez, o macOS pedirá permissão para acessar Downloads.
+
+ca: Les apps que porta macOS (Mail, Música, TV, Podcasts, Notícies, Borsa, Mapes, Escacs…) viuen al volum del sistema, que està segellat i és de només lectura. Per treure-les caldria desactivar la Protecció de la integritat del sistema (SIP), cosa que deixa el Mac menys protegit, i tornarien a aparèixer amb la següent actualització de macOS.
+en: The apps that come with macOS (Mail, Music, TV, Podcasts, News, Stocks, Maps, Chess…) live on the system volume, which is sealed and read-only. Removing them would require turning off System Integrity Protection (SIP), which leaves your Mac less protected, and they would come back with the next macOS update.
+es: Las apps que incluye macOS (Mail, Música, TV, Podcasts, News, Bolsa, Mapas, Ajedrez…) están en el volumen del sistema, que está sellado y es de solo lectura. Para eliminarlas habría que desactivar la protección de la integridad del sistema (SIP), lo que deja el Mac menos protegido, y volverían a aparecer con la siguiente actualización de macOS.
+fr: Les apps fournies avec macOS (Mail, Musique, TV, Podcasts, News, Bourse, Plans, Échecs…) se trouvent sur le volume système, qui est scellé et en lecture seule. Pour les supprimer, il faudrait désactiver la protection de l'intégrité du système (SIP), ce qui rend le Mac moins protégé, et elles reviendraient à la prochaine mise à jour de macOS.
+de: Die Apps, die mit macOS geliefert werden (Mail, Musik, TV, Podcasts, News, Aktien, Karten, Schach …), liegen auf dem Systemvolume, das versiegelt und schreibgeschützt ist. Zum Entfernen müsstest du den Systemintegritätsschutz (SIP) deaktivieren, was deinen Mac weniger schützt, und mit dem nächsten macOS-Update wären sie wieder da.
+it: Le app incluse in macOS (Mail, Musica, TV, Podcast, News, Borsa, Mappe, Scacchi…) si trovano sul volume di sistema, che è sigillato e di sola lettura. Per rimuoverle bisognerebbe disattivare la protezione dell'integrità del sistema (SIP), il che rende il Mac meno protetto, e riapparirebbero con il prossimo aggiornamento di macOS.
+pt: Os apps que vêm com o macOS (Mail, Música, TV, Podcasts, News, Bolsa, Mapas, Xadrez…) ficam no volume do sistema, que é selado e somente leitura. Para removê-los seria preciso desativar a Proteção da Integridade do Sistema (SIP), o que deixa o Mac menos protegido, e eles voltariam com a próxima atualização do macOS.
+
+ca: Llistant ~/%@…
+en: Listing ~/%@…
+es: Listando ~/%@…
+fr: Liste de ~/%@…
+de: ~/%@ wird aufgelistet …
+it: Elenco di ~/%@…
+pt: Listando ~/%@…
+
+ca: Manteniment
+en: Maintenance
+es: Mantenimiento
+fr: Maintenance
+de: Wartung
+it: Manutenzione
+pt: Manutenção
+
+ca: Marca els segurs
+en: Select safe items
+es: Marcar los seguros
+fr: Sélectionner les éléments sûrs
+de: Sichere auswählen
+it: Seleziona quelli sicuri
+pt: Marcar os seguros
+
+ca: Memòria
+en: Memory
+es: Memoria
+fr: Mémoire
+de: Arbeitsspeicher
+it: Memoria
+pt: Memória
+
+ca: Memòria cau
+en: Caches
+es: Cachés
+fr: Caches
+de: Caches
+it: Cache
+pt: Caches
+
+ca: Memòria cau dels perfils de Chrome, Brave, Edge i Arc. El navegador la torna a crear.
+en: Cache from Chrome, Brave, Edge and Arc profiles. The browser recreates it.
+es: Caché de los perfiles de Chrome, Brave, Edge y Arc. El navegador la vuelve a crear.
+fr: Cache des profils de Chrome, Brave, Edge et Arc. Le navigateur le recrée.
+de: Cache der Profile von Chrome, Brave, Edge und Arc. Der Browser erstellt ihn neu.
+it: Cache dei profili di Chrome, Brave, Edge e Arc. Il browser la ricrea.
+pt: Cache dos perfis do Chrome, Brave, Edge e Arc. O navegador o recria.
+
+ca: Memòria d'intercanvi
+en: Swap
+es: Memoria de intercambio
+fr: Mémoire d'échange
+de: Auslagerungsspeicher
+it: Memoria di swap
+pt: Memória de troca
+
+ca: Mida mínima
+en: Minimum size
+es: Tamaño mínimo
+fr: Taille minimale
+de: Mindestgröße
+it: Dimensione minima
+pt: Tamanho mínimo
+
+ca: Monitor
+en: Monitor
+es: Monitor
+fr: Moniteur
+de: Monitor
+it: Monitor
+pt: Monitor
+
+ca: Mostra al Finder
+en: Show in Finder
+es: Mostrar en Finder
+fr: Afficher dans le Finder
+de: Im Finder zeigen
+it: Mostra nel Finder
+pt: Mostrar no Finder
+
+ca: Mostra el fitxer al Finder
+en: Show the file in Finder
+es: Mostrar el archivo en Finder
+fr: Afficher le fichier dans le Finder
+de: Datei im Finder zeigen
+it: Mostra il file nel Finder
+pt: Mostrar o arquivo no Finder
+
+ca: Mou a la paperera
+en: Move to Trash
+es: Trasladar a la Papelera
+fr: Placer dans la corbeille
+de: In den Papierkorb legen
+it: Sposta nel Cestino
+pt: Mover para o Lixo
+
+ca: Més antic
+en: Oldest
+es: Más antiguo
+fr: Le plus ancien
+de: Älteste
+it: Più vecchio
+pt: Mais antigo
+
+ca: Navegadors
+en: Browsers
+es: Navegadores
+fr: Navigateurs
+de: Browser
+it: Browser
+pt: Navegadores
+
+ca: Neteja
+en: Clean Up
+es: Limpieza
+fr: Nettoyage
+de: Bereinigen
+it: Pulizia
+pt: Limpeza
+
+ca: Neteja %@
+en: Clean Up %@
+es: Limpiar %@
+fr: Nettoyer %@
+de: %@ bereinigen
+it: Pulisci %@
+pt: Limpar %@
+
+ca: Neteja Homebrew
+en: Clean up Homebrew
+es: Limpiar Homebrew
+fr: Nettoyer Homebrew
+de: Homebrew bereinigen
+it: Pulisci Homebrew
+pt: Limpar o Homebrew
+
+ca: No existeix: %@
+en: Doesn't exist: %@
+es: No existe: %@
+fr: N'existe pas : %@
+de: Existiert nicht: %@
+it: Non esiste: %@
+pt: Não existe: %@
+
+ca: No hi ha cap app instal·lada amb l'identificador %@.
+en: No installed app has the identifier %@.
+es: No hay ninguna app instalada con el identificador %@.
+fr: Aucune app installée n'a l'identifiant %@.
+de: Keine installierte App hat die Kennung %@.
+it: Nessuna app installata ha l'identificatore %@.
+pt: Nenhum app instalado tem o identificador %@.
+
+ca: No hi ha fitxers repetits d'1 MB o més.
+en: There are no duplicate files of 1 MB or more.
+es: No hay archivos repetidos de 1 MB o más.
+fr: Aucun fichier en double de 1 Mo ou plus.
+de: Es gibt keine doppelten Dateien ab 1 MB.
+it: Non ci sono file ripetuti da 1 MB in su.
+pt: Não há arquivos repetidos de 1 MB ou mais.
+
+ca: No hi ha fitxers tan grans
+en: No files that large
+es: No hay archivos tan grandes
+fr: Aucun fichier aussi volumineux
+de: Keine so großen Dateien
+it: Nessun file così grande
+pt: Não há arquivos tão grandes
+
+ca: No hi ha res per netejar.
+en: Nothing to clean up.
+es: No hay nada que limpiar.
+fr: Rien à nettoyer.
+de: Nichts zu bereinigen.
+it: Non c'è niente da pulire.
+pt: Não há nada para limpar.
+
+ca: No hi ha res que es pugui llegir aquí.
+en: There's nothing readable here.
+es: No hay nada que se pueda leer aquí.
+fr: Il n'y a rien de lisible ici.
+de: Hier gibt es nichts Lesbares.
+it: Qui non c'è niente di leggibile.
+pt: Não há nada que possa ser lido aqui.
+
+ca: No n'hi ha cap.
+en: There are none.
+es: No hay ninguno.
+fr: Il n'y en a aucun.
+de: Keine vorhanden.
+it: Non ce n'è nessuno.
+pt: Não há nenhum.
+
+ca: No s'analitza per privadesa: macOS demanaria permís per accedir a la fototeca o a la biblioteca.
+en: Not scanned for privacy: macOS would ask for permission to access the Photos library or media library.
+es: No se analiza por privacidad: macOS pediría permiso para acceder a la fototeca o a la biblioteca.
+fr: Non analysé par respect de la vie privée : macOS demanderait l'accès à la photothèque ou à la bibliothèque.
+de: Aus Datenschutzgründen nicht analysiert: macOS würde nach Zugriff auf die Fotomediathek bzw. Mediathek fragen.
+it: Non analizzato per privacy: macOS chiederebbe il permesso di accedere alla libreria di Foto o alla libreria.
+pt: Não analisado por privacidade: o macOS pediria permissão para acessar a fototeca ou a biblioteca.
+
+ca: No s'ha pogut desactivar.
+en: Couldn't disable it.
+es: No se ha podido desactivar.
+fr: Impossible de le désactiver.
+de: Konnte nicht deaktiviert werden.
+it: Impossibile disattivarlo.
+pt: Não foi possível desativar.
+
+ca: No s'ha pogut desinstal·lar %@.
+en: Couldn't uninstall %@.
+es: No se ha podido desinstalar %@.
+fr: Impossible de désinstaller %@.
+de: %@ konnte nicht deinstalliert werden.
+it: Impossibile disinstallare %@.
+pt: Não foi possível desinstalar %@.
+
+ca: No s'ha pogut fer.
+en: It couldn't be done.
+es: No se ha podido hacer.
+fr: L'opération a échoué.
+de: Das hat nicht funktioniert.
+it: Non è stato possibile farlo.
+pt: Não foi possível fazer.
+
+ca: No s'ha pogut tancar %@.
+en: Couldn't quit %@.
+es: No se ha podido cerrar %@.
+fr: Impossible de quitter %@.
+de: %@ konnte nicht beendet werden.
+it: Impossibile chiudere %@.
+pt: Não foi possível encerrar %@.
+
+ca: No s'han trobat fitxers relacionats a la teva Biblioteca.
+en: No related files were found in your Library.
+es: No se han encontrado archivos relacionados en tu Biblioteca.
+fr: Aucun fichier associé n'a été trouvé dans votre bibliothèque.
+de: In deiner Library wurden keine zugehörigen Dateien gefunden.
+it: Non sono stati trovati file correlati nella tua Libreria.
+pt: Nenhum arquivo relacionado foi encontrado na sua Biblioteca.
+
+ca: Només els que no has obert fa més de 6 mesos
+en: Only those not opened in over 6 months
+es: Solo los que no has abierto en más de 6 meses
+fr: Seulement ceux non ouverts depuis plus de 6 mois
+de: Nur solche, die du seit über 6 Monaten nicht geöffnet hast
+it: Solo quelli che non apri da più di 6 mesi
+pt: Só os que você não abre há mais de 6 meses
+
+ca: Només hi ha els serveis d'Apple, que no es toquen.
+en: There are only Apple's services, which are never touched.
+es: Solo están los servicios de Apple, que no se tocan.
+fr: Il n'y a que les services d'Apple, qui ne sont jamais modifiés.
+de: Es gibt nur Apple-Dienste, die nicht angetastet werden.
+it: Ci sono solo i servizi di Apple, che non vengono toccati.
+pt: Só há os serviços da Apple, que não são alterados.
+
+ca: Normal
+en: Normal
+es: Normal
+fr: Normale
+de: Normal
+it: Normale
+pt: Normal
+
+ca: Obert: %@
+en: Opened: %@
+es: Abierto: %@
+fr: Ouvert : %@
+de: Geöffnet: %@
+it: Aperto: %@
+pt: Aberto: %@
+
+ca: Obre la configuració
+en: Open Settings
+es: Abrir Ajustes
+fr: Ouvrir les Réglages
+de: Einstellungen öffnen
+it: Apri Impostazioni
+pt: Abrir Ajustes
+
+ca: On és l'espai del disc. Fes clic en una carpeta per entrar-hi.
+en: Where your disk space goes. Click a folder to open it.
+es: Dónde está el espacio del disco. Haz clic en una carpeta para entrar.
+fr: Où va l'espace disque. Cliquez sur un dossier pour l'ouvrir.
+de: Wo dein Speicherplatz hingeht. Klicke auf einen Ordner, um ihn zu öffnen.
+it: Dove si trova lo spazio del disco. Fai clic su una cartella per aprirla.
+pt: Onde está o espaço do disco. Clique em uma pasta para entrar nela.
+
+ca: Orfe
+en: Orphan
+es: Huérfano
+fr: Orphelin
+de: Verwaist
+it: Orfano
+pt: Órfão
+
+ca: Paperera
+en: Trash
+es: Papelera
+fr: Corbeille
+de: Papierkorb
+it: Cestino
+pt: Lixo
+
+ca: Paquet
+en: Package
+es: Paquete
+fr: Paquet
+de: Paket
+it: Pacchetto
+pt: Pacote
+
+ca: Per què no es pot desinstal·lar
+en: Why it can't be uninstalled
+es: Por qué no se puede desinstalar
+fr: Pourquoi elle ne peut pas être désinstallée
+de: Warum sie nicht deinstalliert werden kann
+it: Perché non si può disinstallare
+pt: Por que não pode ser desinstalado
+
+ca: Preferències
+en: Preferences
+es: Preferencias
+fr: Préférences
+de: Einstellungen
+it: Preferenze
+pt: Preferências
+
+ca: Prem «Busca» per començar.
+en: Click “Search” to start.
+es: Pulsa «Buscar» para empezar.
+fr: Cliquez sur « Rechercher » pour commencer.
+de: Klicke auf „Suchen“, um zu beginnen.
+it: Premi «Cerca» per iniziare.
+pt: Clique em “Buscar” para começar.
+
+ca: Pressió: %@ · Apps %@ · Comprimida %@
+en: Pressure: %@ · Apps %@ · Compressed %@
+es: Presión: %@ · Apps %@ · Comprimida %@
+fr: Pression : %@ · Apps %@ · Compressée %@
+de: Druck: %@ · Apps %@ · Komprimiert %@
+it: Pressione: %@ · App %@ · Compressa %@
+pt: Pressão: %@ · Apps %@ · Comprimida %@
+
+ca: Privat
+en: Private
+es: Privado
+fr: Privé
+de: Privat
+it: Privato
+pt: Privado
+
+ca: Processador
+en: Processor
+es: Procesador
+fr: Processeur
+de: Prozessor
+it: Processore
+pt: Processador
+
+ca: Processos que més gasten
+en: Top processes
+es: Procesos que más consumen
+fr: Processus les plus gourmands
+de: Prozesse mit dem höchsten Verbrauch
+it: Processi che consumano di più
+pt: Processos que mais consomem
+
+ca: Programes que s'obren sols en engegar el Mac o en segon pla. Els que apunten a un programa que ja no existeix són restes d'apps desinstal·lades.
+en: Programs that open on their own at startup or in the background. Those pointing to a program that no longer exists are leftovers from uninstalled apps.
+es: Programas que se abren solos al encender el Mac o en segundo plano. Los que apuntan a un programa que ya no existe son restos de apps desinstaladas.
+fr: Programmes qui s'ouvrent seuls au démarrage ou en arrière-plan. Ceux qui pointent vers un programme qui n'existe plus sont des restes d'apps désinstallées.
+de: Programme, die beim Start oder im Hintergrund von selbst laufen. Die, die auf ein nicht mehr vorhandenes Programm verweisen, sind Reste deinstallierter Apps.
+it: Programmi che si aprono da soli all'avvio del Mac o in background. Quelli che puntano a un programma che non esiste più sono residui di app disinstallate.
+pt: Programas que abrem sozinhos ao ligar o Mac ou em segundo plano. Os que apontam para um programa que não existe mais são restos de apps desinstalados.
+
+ca: Prova amb una mida mínima més petita o treu el filtre de fitxers antics.
+en: Try a smaller minimum size or turn off the old files filter.
+es: Prueba con un tamaño mínimo más pequeño o quita el filtro de archivos antiguos.
+fr: Essayez une taille minimale plus petite ou retirez le filtre des fichiers anciens.
+de: Probiere eine kleinere Mindestgröße oder schalte den Filter für alte Dateien aus.
+it: Prova con una dimensione minima più piccola o togli il filtro dei file vecchi.
+pt: Tente um tamanho mínimo menor ou tire o filtro de arquivos antigos.
+
+ca: Què pots fer
+en: What you can do
+es: Qué puedes hacer
+fr: Ce que vous pouvez faire
+de: Was du tun kannst
+it: Cosa puoi fare
+pt: O que você pode fazer
+
+ca: Reactiva Spotlight
+en: Turn Spotlight back on
+es: Reactivar Spotlight
+fr: Réactiver Spotlight
+de: Spotlight wieder aktivieren
+it: Riattiva Spotlight
+pt: Reativar o Spotlight
+
+ca: Reconstrueix la base de dades d'apps
+en: Rebuild the app database
+es: Reconstruir la base de datos de apps
+fr: Reconstruire la base de données des apps
+de: App-Datenbank neu aufbauen
+it: Ricostruisci il database delle app
+pt: Reconstruir o banco de dados de apps
+
+ca: Registres
+en: Logs
+es: Registros
+fr: Journaux
+de: Protokolle
+it: Log
+pt: Registros
+
+ca: Registres d'activitat i informes d'errors antics.
+en: Activity logs and old crash reports.
+es: Registros de actividad e informes de errores antiguos.
+fr: Journaux d'activité et anciens rapports d'erreur.
+de: Aktivitätsprotokolle und alte Absturzberichte.
+it: Log di attività e vecchi rapporti di errore.
+pt: Registros de atividade e relatórios de erros antigos.
+
+ca: Reinicia el Dock i el Finder
+en: Restart the Dock and Finder
+es: Reiniciar el Dock y el Finder
+fr: Redémarrer le Dock et le Finder
+de: Dock und Finder neu starten
+it: Riavvia il Dock e il Finder
+pt: Reiniciar o Dock e o Finder
+
+ca: Rendiment
+en: Performance
+es: Rendimiento
+fr: Performances
+de: Leistung
+it: Prestazioni
+pt: Desempenho
+
+ca: Residus d'apps
+en: App Leftovers
+es: Restos de apps
+fr: Restes d'apps
+de: App-Reste
+it: Residui di app
+pt: Restos de apps
+
+ca: Restes d'apps desinstal·lades (%ld)
+en: Leftovers from uninstalled apps (%ld)
+es: Restos de apps desinstaladas (%ld)
+fr: Restes d'apps désinstallées (%ld)
+de: Reste deinstallierter Apps (%ld)
+it: Residui di app disinstallate (%ld)
+pt: Restos de apps desinstalados (%ld)
+
+ca: Revisa
+en: Review
+es: Revisar
+fr: À vérifier
+de: Prüfen
+it: Verifica
+pt: Revisar
+
+ca: Revisa Baixades
+en: Check Downloads
+es: Revisar Descargas
+fr: Vérifier Téléchargements
+de: Downloads prüfen
+it: Controlla Download
+pt: Verificar Downloads
+
+ca: Revisa'ls un per un: aquí res no es marca sol.
+en: Review them one by one: nothing here is selected automatically.
+es: Revísalos uno a uno: aquí nada se marca solo.
+fr: Vérifiez-les un par un : rien n'est sélectionné automatiquement ici.
+de: Prüfe sie einzeln: Hier wird nichts automatisch ausgewählt.
+it: Controllali uno per uno: qui niente si seleziona da solo.
+pt: Revise um por um: aqui nada é marcado sozinho.
+
+ca: Revisant LaunchAgents i LaunchDaemons.
+en: Checking LaunchAgents and LaunchDaemons.
+es: Revisando LaunchAgents y LaunchDaemons.
+fr: Vérification des LaunchAgents et LaunchDaemons.
+de: LaunchAgents und LaunchDaemons werden geprüft.
+it: Controllo di LaunchAgents e LaunchDaemons.
+pt: Verificando LaunchAgents e LaunchDaemons.
+
+ca: Revisant els agents d'inici…
+en: Checking launch agents…
+es: Revisando los agentes de inicio…
+fr: Vérification des agents de lancement…
+de: Startagenten werden geprüft …
+it: Controllo degli agenti di avvio…
+pt: Verificando os agentes de início…
+
+ca: Revisant els registres…
+en: Checking logs…
+es: Revisando los registros…
+fr: Vérification des journaux…
+de: Protokolle werden geprüft …
+it: Controllo dei log…
+pt: Verificando os registros…
+
+ca: Revisant les eines de desenvolupament…
+en: Checking developer tools…
+es: Revisando las herramientas de desarrollo…
+fr: Vérification des outils de développement…
+de: Entwicklertools werden geprüft …
+it: Controllo degli strumenti di sviluppo…
+pt: Verificando as ferramentas de desenvolvimento…
+
+ca: Revisant navegadors, Mail i còpies de l'iPhone…
+en: Checking browsers, Mail and iPhone backups…
+es: Revisando navegadores, Mail y copias del iPhone…
+fr: Vérification des navigateurs, de Mail et des sauvegardes de l'iPhone…
+de: Browser, Mail und iPhone-Backups werden geprüft …
+it: Controllo di browser, Mail e backup dell'iPhone…
+pt: Verificando navegadores, Mail e backups do iPhone…
+
+ca: Revisant ~/%@…
+en: Checking ~/%@…
+es: Revisando ~/%@…
+fr: Vérification de ~/%@…
+de: ~/%@ wird geprüft …
+it: Controllo di ~/%@…
+pt: Verificando ~/%@…
+
+ca: %ld registre oblidat
+en: %ld receipt forgotten
+es: %ld registro olvidado
+fr: %ld reçu oublié
+de: %ld Beleg entfernt
+it: %ld ricevuta dimenticata
+pt: %ld registro esquecido
+
+ca: %ld registres oblidats
+en: %ld receipts forgotten
+es: %ld registros olvidados
+fr: %ld reçus oubliés
+de: %ld Belege entfernt
+it: %ld ricevute dimenticate
+pt: %ld registros esquecidos
+
+ca: Es tancaran els processos del fabricant que quedin oberts, s'aturaran els seus serveis i %@ es mouran a la paperera. Per al que és del sistema, macOS et demanarà la contrasenya. Oblidar els registres d'instal·lació no es pot desfer, però no afecta res més.
+en: The developer's remaining processes will be quit, its services stopped and %@ moved to the Trash. For system items, macOS will ask for your password. Forgetting installer receipts can't be undone, but it doesn't affect anything else.
+es: Se cerrarán los procesos del fabricante que sigan abiertos, se detendrán sus servicios y %@ se trasladarán a la Papelera. Para lo que es del sistema, macOS te pedirá la contraseña. Olvidar los registros de instalación no se puede deshacer, pero no afecta a nada más.
+fr: Les processus restants de l'éditeur seront fermés, ses services arrêtés et %@ placés dans la corbeille. Pour les éléments système, macOS demandera votre mot de passe. Oublier les reçus d'installation est irréversible, mais n'affecte rien d'autre.
+de: Verbleibende Prozesse des Herstellers werden beendet, seine Dienste gestoppt und %@ in den Papierkorb gelegt. Für Systemobjekte fragt macOS nach deinem Passwort. Das Entfernen von Installationsbelegen kann nicht widerrufen werden, wirkt sich aber auf nichts anderes aus.
+it: Verranno chiusi i processi dello sviluppatore ancora aperti, fermati i suoi servizi e %@ spostati nel Cestino. Per gli elementi di sistema, macOS ti chiederà la password. Dimenticare le ricevute di installazione non si può annullare, ma non influisce su nient'altro.
+pt: Os processos restantes do desenvolvedor serão encerrados, os serviços serão parados e %@ serão movidos para o Lixo. Para os itens do sistema, o macOS pedirá sua senha. Esquecer os registros de instalação não pode ser desfeito, mas não afeta mais nada.
+
+ca: No es toca perquè %@
+en: Left untouched because %@
+es: No se toca porque %@
+fr: Non modifié car %@
+de: Bleibt unverändert, weil %@
+it: Non viene toccato perché %@
+pt: Não é alterado porque %@
+
+ca: No tens cap app d'aquest fabricant instal·lada. Això és el que n'ha quedat al Mac.
+en: You don't have any app from this developer installed. This is what's left on your Mac.
+es: No tienes ninguna app de este fabricante instalada. Esto es lo que ha quedado en el Mac.
+fr: Aucune app de cet éditeur n'est installée. Voici ce qu'il en reste sur votre Mac.
+de: Du hast keine App dieses Herstellers installiert. Das ist davon auf deinem Mac übrig.
+it: Non hai nessuna app di questo sviluppatore installata. Ecco cosa ne è rimasto sul Mac.
+pt: Você não tem nenhum app deste desenvolvedor instalado. Isto é o que sobrou no Mac.
+
+ca: Oblida %ld registre d'instal·lació (pkgutil)
+en: Forget %ld installer receipt (pkgutil)
+es: Olvidar %ld registro de instalación (pkgutil)
+fr: Oublier %ld reçu d'installation (pkgutil)
+de: %ld Installationsbeleg entfernen (pkgutil)
+it: Dimentica %ld ricevuta di installazione (pkgutil)
+pt: Esquecer %ld registro de instalação (pkgutil)
+
+ca: Oblida %ld registres d'instal·lació (pkgutil)
+en: Forget %ld installer receipts (pkgutil)
+es: Olvidar %ld registros de instalación (pkgutil)
+fr: Oublier %ld reçus d'installation (pkgutil)
+de: %ld Installationsbelege entfernen (pkgutil)
+it: Dimentica %ld ricevute di installazione (pkgutil)
+pt: Esquecer %ld registros de instalação (pkgutil)
+
+ca: Protegit
+en: Protected
+es: Protegido
+fr: Protégé
+de: Geschützt
+it: Protetto
+pt: Protegido
+
+ca: Restes de %@
+en: %@ leftovers
+es: Restos de %@
+fr: Restes de %@
+de: Reste von %@
+it: Residui di %@
+pt: Restos de %@
+
+ca: Restes profundes: no tens cap app d'aquest fabricant, però n'han quedat fitxers.
+en: Deep leftovers: you have no app from this developer, but files were left behind.
+es: Restos profundos: no tienes ninguna app de este fabricante, pero han quedado archivos.
+fr: Restes profonds : vous n'avez aucune app de cet éditeur, mais des fichiers sont restés.
+de: Tiefe Reste: Du hast keine App dieses Herstellers, aber es sind Dateien übrig.
+it: Residui profondi: non hai nessuna app di questo sviluppatore, ma sono rimasti dei file.
+pt: Restos profundos: você não tem nenhum app deste desenvolvedor, mas sobraram arquivos.
+
+ca: S'aturaran: %@
+en: Will be quit: %@
+es: Se detendrán: %@
+fr: Seront arrêtés : %@
+de: Wird beendet: %@
+it: Verranno fermati: %@
+pt: Serão encerrados: %@
+
+ca: S'aturarà «%@» i el fitxer %@ es mourà a la paperera.
+en: “%@” will be stopped and the file %@ moved to the Trash.
+es: Se detendrá «%@» y el archivo %@ se trasladará a la Papelera.
+fr: « %@ » sera arrêté et le fichier %@ placé dans la corbeille.
+de: „%@“ wird gestoppt und die Datei %@ in den Papierkorb gelegt.
+it: «%@» verrà fermato e il file %@ spostato nel Cestino.
+pt: “%@” será parado e o arquivo %@ será movido para o Lixo.
+
+ca: S'aturarà «%@» i el fitxer %@ es mourà a la paperera. Com que és a /Library, macOS et demanarà la contrasenya d'administrador.
+en: “%@” will be stopped and the file %@ moved to the Trash. Because it's in /Library, macOS will ask for an administrator password.
+es: Se detendrá «%@» y el archivo %@ se trasladará a la Papelera. Como está en /Library, macOS te pedirá la contraseña de administrador.
+fr: « %@ » sera arrêté et le fichier %@ placé dans la corbeille. Comme il se trouve dans /Library, macOS demandera un mot de passe administrateur.
+de: „%@“ wird gestoppt und die Datei %@ in den Papierkorb gelegt. Da sie in /Library liegt, fragt macOS nach einem Administratorpasswort.
+it: «%@» verrà fermato e il file %@ spostato nel Cestino. Poiché si trova in /Library, macOS ti chiederà la password di amministratore.
+pt: “%@” será parado e o arquivo %@ será movido para o Lixo. Como está em /Library, o macOS pedirá a senha de administrador.
+
+ca: S'esborrarà definitivament el que hi ha a la paperera, excepte fotos i vídeos, que Neteja no esborra mai. No es pot desfer.
+en: Everything in the Trash will be permanently deleted, except photos and videos, which Neteja never deletes. This can't be undone.
+es: Se eliminará definitivamente lo que hay en la Papelera, excepto fotos y vídeos, que Neteja nunca elimina. No se puede deshacer.
+fr: Le contenu de la corbeille sera supprimé définitivement, sauf les photos et vidéos, que Neteja ne supprime jamais. Action irréversible.
+de: Der Inhalt des Papierkorbs wird endgültig gelöscht, außer Fotos und Videos, die Neteja nie löscht. Das kann nicht widerrufen werden.
+it: Il contenuto del Cestino verrà eliminato definitivamente, tranne foto e video, che Neteja non elimina mai. Non si può annullare.
+pt: O conteúdo do Lixo será apagado definitivamente, exceto fotos e vídeos, que o Neteja nunca apaga. Não é possível desfazer.
+
+ca: S'executaran «brew cleanup» i «brew autoremove». Les versions antigues esborrades no es poden recuperar, però es poden tornar a instal·lar.
+en: “brew cleanup” and “brew autoremove” will run. Deleted old versions can't be recovered, but they can be reinstalled.
+es: Se ejecutarán «brew cleanup» y «brew autoremove». Las versiones antiguas eliminadas no se pueden recuperar, pero se pueden volver a instalar.
+fr: « brew cleanup » et « brew autoremove » seront exécutés. Les anciennes versions supprimées ne sont pas récupérables, mais peuvent être réinstallées.
+de: „brew cleanup“ und „brew autoremove“ werden ausgeführt. Gelöschte alte Versionen sind nicht wiederherstellbar, können aber neu installiert werden.
+it: Verranno eseguiti «brew cleanup» e «brew autoremove». Le versioni vecchie eliminate non si possono recuperare, ma si possono reinstallare.
+pt: Serão executados “brew cleanup” e “brew autoremove”. As versões antigas apagadas não podem ser recuperadas, mas podem ser reinstaladas.
+
+ca: S'executarà «dscacheutil -flushcache» i «killall -HUP mDNSResponder». Et demanarà la contrasenya d'administrador.
+en: “dscacheutil -flushcache” and “killall -HUP mDNSResponder” will run. You'll be asked for an administrator password.
+es: Se ejecutará «dscacheutil -flushcache» y «killall -HUP mDNSResponder». Te pedirá la contraseña de administrador.
+fr: « dscacheutil -flushcache » et « killall -HUP mDNSResponder » seront exécutés. Un mot de passe administrateur sera demandé.
+de: „dscacheutil -flushcache“ und „killall -HUP mDNSResponder“ werden ausgeführt. Du wirst nach einem Administratorpasswort gefragt.
+it: Verranno eseguiti «dscacheutil -flushcache» e «killall -HUP mDNSResponder». Ti verrà chiesta la password di amministratore.
+pt: Serão executados “dscacheutil -flushcache” e “killall -HUP mDNSResponder”. A senha de administrador será solicitada.
+
+ca: S'executarà «lsregister -kill -r» per a tots els dominis. Durant uns minuts, «Obre amb» pot sortir incomplet.
+en: “lsregister -kill -r” will run for all domains. For a few minutes, “Open With” may look incomplete.
+es: Se ejecutará «lsregister -kill -r» para todos los dominios. Durante unos minutos, «Abrir con» puede aparecer incompleto.
+fr: « lsregister -kill -r » sera exécuté pour tous les domaines. Pendant quelques minutes, « Ouvrir avec » peut être incomplet.
+de: „lsregister -kill -r“ wird für alle Domänen ausgeführt. Einige Minuten lang kann „Öffnen mit“ unvollständig sein.
+it: Verrà eseguito «lsregister -kill -r» per tutti i domini. Per qualche minuto «Apri con» potrebbe essere incompleto.
+pt: Será executado “lsregister -kill -r” para todos os domínios. Por alguns minutos, “Abrir com” pode aparecer incompleto.
+
+ca: S'executarà «mdutil -i on /System/Volumes/Data». Spotlight indexarà el disc durant una estona i el Mac pot anar més carregat. Et demanarà la contrasenya d'administrador.
+en: “mdutil -i on /System/Volumes/Data” will run. Spotlight will index the disk for a while and your Mac may be busier. You'll be asked for an administrator password.
+es: Se ejecutará «mdutil -i on /System/Volumes/Data». Spotlight indexará el disco durante un rato y el Mac puede ir más cargado. Te pedirá la contraseña de administrador.
+fr: « mdutil -i on /System/Volumes/Data » sera exécuté. Spotlight indexera le disque pendant un moment et le Mac pourra être plus chargé. Un mot de passe administrateur sera demandé.
+de: „mdutil -i on /System/Volumes/Data“ wird ausgeführt. Spotlight indiziert eine Weile das Volume und der Mac kann stärker ausgelastet sein. Du wirst nach einem Administratorpasswort gefragt.
+it: Verrà eseguito «mdutil -i on /System/Volumes/Data». Spotlight indicizzerà il disco per un po' e il Mac potrebbe essere più carico. Ti verrà chiesta la password di amministratore.
+pt: Será executado “mdutil -i on /System/Volumes/Data”. O Spotlight indexará o disco por um tempo e o Mac pode ficar mais carregado. A senha de administrador será solicitada.
+
+ca: S'executarà «purge». El Mac pot anar una mica més lent uns segons. Et demanarà la contrasenya d'administrador.
+en: “purge” will run. Your Mac may be a bit slower for a few seconds. You'll be asked for an administrator password.
+es: Se ejecutará «purge». El Mac puede ir un poco más lento unos segundos. Te pedirá la contraseña de administrador.
+fr: « purge » sera exécuté. Le Mac peut être un peu plus lent pendant quelques secondes. Un mot de passe administrateur sera demandé.
+de: „purge“ wird ausgeführt. Der Mac kann einige Sekunden etwas langsamer sein. Du wirst nach einem Administratorpasswort gefragt.
+it: Verrà eseguito «purge». Il Mac potrebbe essere un po' più lento per qualche secondo. Ti verrà chiesta la password di amministratore.
+pt: Será executado “purge”. O Mac pode ficar um pouco mais lento por alguns segundos. A senha de administrador será solicitada.
+
+ca: S'executarà «xcrun simctl delete unavailable». Els dispositius esborrats no es poden recuperar, però es poden tornar a crear a Xcode.
+en: “xcrun simctl delete unavailable” will run. Deleted devices can't be recovered, but you can create them again in Xcode.
+es: Se ejecutará «xcrun simctl delete unavailable». Los dispositivos eliminados no se pueden recuperar, pero se pueden volver a crear en Xcode.
+fr: « xcrun simctl delete unavailable » sera exécuté. Les appareils supprimés ne sont pas récupérables, mais peuvent être recréés dans Xcode.
+de: „xcrun simctl delete unavailable“ wird ausgeführt. Gelöschte Geräte sind nicht wiederherstellbar, können aber in Xcode neu erstellt werden.
+it: Verrà eseguito «xcrun simctl delete unavailable». I dispositivi eliminati non si possono recuperare, ma si possono ricreare in Xcode.
+pt: Será executado “xcrun simctl delete unavailable”. Os dispositivos apagados não podem ser recuperados, mas podem ser criados de novo no Xcode.
+
+ca: S'ha aturat, però no s'ha pogut moure a la paperera: %@
+en: It was stopped, but couldn't be moved to the Trash: %@
+es: Se ha detenido, pero no se ha podido trasladar a la Papelera: %@
+fr: Il a été arrêté, mais n'a pas pu être placé dans la corbeille : %@
+de: Wurde gestoppt, konnte aber nicht in den Papierkorb gelegt werden: %@
+it: È stato fermato, ma non è stato possibile spostarlo nel Cestino: %@
+pt: Foi parado, mas não pôde ser movido para o Lixo: %@
+
+ca: S'ha buidat la paperera, però s'hi ha deixat %ld element amb fotos o vídeos: Neteja no esborra mai fotos.
+en: The Trash was emptied, but %ld item with photos or videos was left in it: Neteja never deletes photos.
+es: Se ha vaciado la Papelera, pero se ha dejado %ld elemento con fotos o vídeos: Neteja nunca elimina fotos.
+fr: La corbeille a été vidée, mais %ld élément contenant des photos ou des vidéos y a été laissé : Neteja ne supprime jamais de photos.
+de: Der Papierkorb wurde entleert, aber %ld Objekt mit Fotos oder Videos wurde darin gelassen: Neteja löscht nie Fotos.
+it: Il Cestino è stato svuotato, ma vi è stato lasciato %ld elemento con foto o video: Neteja non elimina mai le foto.
+pt: O Lixo foi esvaziado, mas %ld item com fotos ou vídeos foi mantido: o Neteja nunca apaga fotos.
+
+ca: S'ha buidat la paperera, però s'hi han deixat %ld elements amb fotos o vídeos: Neteja no esborra mai fotos.
+en: The Trash was emptied, but %ld items with photos or videos were left in it: Neteja never deletes photos.
+es: Se ha vaciado la Papelera, pero se han dejado %ld elementos con fotos o vídeos: Neteja nunca elimina fotos.
+fr: La corbeille a été vidée, mais %ld éléments contenant des photos ou des vidéos y ont été laissés : Neteja ne supprime jamais de photos.
+de: Der Papierkorb wurde entleert, aber %ld Objekte mit Fotos oder Videos wurden darin gelassen: Neteja löscht nie Fotos.
+it: Il Cestino è stato svuotato, ma vi sono stati lasciati %ld elementi con foto o video: Neteja non elimina mai le foto.
+pt: O Lixo foi esvaziado, mas %ld itens com fotos ou vídeos foram mantidos: o Neteja nunca apaga fotos.
+
+ca: S'ha demanat a %@ que es tanqui.
+en: %@ was asked to quit.
+es: Se ha pedido a %@ que se cierre.
+fr: %@ a été invité à se fermer.
+de: %@ wurde gebeten, sich zu beenden.
+it: È stato chiesto a %@ di chiudersi.
+pt: Foi solicitado que %@ encerrasse.
+
+ca: S'han mogut %@ a la paperera
+en: %@ moved to the Trash
+es: Se han trasladado %@ a la Papelera
+fr: %@ placés dans la corbeille
+de: %@ in den Papierkorb gelegt
+it: %@ spostati nel Cestino
+pt: %@ movidos para o Lixo
+
+ca: Salut %ld%%
+en: Health %ld%%
+es: Salud %ld%%
+fr: État %ld %%
+de: Zustand %ld %%
+it: Stato %ld%%
+pt: Saúde %ld%%
+
+ca: Scripts d'app
+en: App scripts
+es: Scripts de apps
+fr: Scripts d'apps
+de: App-Skripte
+it: Script delle app
+pt: Scripts de apps
+
+ca: Sense aquest permís no es poden veure tots els residus (per exemple, els contenidors d'apps). Activa Neteja a Configuració del Sistema › Privacitat i seguretat › Accés complet al disc i torna a analitzar.
+en: Without this permission, not all leftovers can be seen (app containers, for example). Turn on Neteja in System Settings › Privacy & Security › Full Disk Access and scan again.
+es: Sin este permiso no se pueden ver todos los restos (por ejemplo, los contenedores de apps). Activa Neteja en Ajustes del Sistema › Privacidad y seguridad › Acceso total al disco y vuelve a analizar.
+fr: Sans cette autorisation, tous les restes ne sont pas visibles (par exemple, les conteneurs d'apps). Activez Neteja dans Réglages Système › Confidentialité et sécurité › Accès complet au disque, puis relancez l'analyse.
+de: Ohne diese Berechtigung sind nicht alle Reste sichtbar (zum Beispiel App-Container). Aktiviere Neteja unter Systemeinstellungen › Datenschutz & Sicherheit › Festplattenvollzugriff und analysiere erneut.
+it: Senza questo permesso non si vedono tutti i residui (per esempio, i contenitori delle app). Attiva Neteja in Impostazioni di Sistema › Privacy e sicurezza › Accesso completo al disco e analizza di nuovo.
+pt: Sem esta permissão não é possível ver todos os restos (por exemplo, os contêineres de apps). Ative o Neteja em Ajustes do Sistema › Privacidade e Segurança › Acesso Total ao Disco e analise de novo.
+
+ca: Sense bateria
+en: No battery
+es: Sin batería
+fr: Sans batterie
+de: Keine Batterie
+it: Senza batteria
+pt: Sem bateria
+
+ca: Servei del sistema
+en: System service
+es: Servicio del sistema
+fr: Service système
+de: Systemdienst
+it: Servizio di sistema
+pt: Serviço do sistema
+
+ca: Si el Dock, el Launchpad o el Finder es queden penjats o mostren icones velles.
+en: If the Dock, Launchpad or Finder hang or show old icons.
+es: Si el Dock, el Launchpad o el Finder se quedan colgados o muestran iconos viejos.
+fr: Si le Dock, Launchpad ou le Finder se bloquent ou affichent d'anciennes icônes.
+de: Wenn Dock, Launchpad oder Finder hängen oder alte Symbole zeigen.
+it: Se il Dock, Launchpad o il Finder si bloccano o mostrano icone vecchie.
+pt: Se o Dock, o Launchpad ou o Finder travarem ou mostrarem ícones antigos.
+
+ca: Simuladors · Memòria cau
+en: Simulators · Cache
+es: Simuladores · Caché
+fr: Simulateurs · Cache
+de: Simulatoren · Cache
+it: Simulatori · Cache
+pt: Simuladores · Cache
+
+ca: Sons i instruments (cal contrasenya)
+en: Sounds and instruments (password required)
+es: Sonidos e instrumentos (requiere contraseña)
+fr: Sons et instruments (mot de passe requis)
+de: Sounds und Instrumente (Passwort erforderlich)
+it: Suoni e strumenti (serve la password)
+pt: Sons e instrumentos (requer senha)
+
+ca: Spotlight està desactivat en aquest Mac: per això el Finder i altres apps no troben res amb la cerca.
+en: Spotlight is turned off on this Mac: that's why the Finder and other apps can't find anything when you search.
+es: Spotlight está desactivado en este Mac: por eso el Finder y otras apps no encuentran nada al buscar.
+fr: Spotlight est désactivé sur ce Mac : c'est pourquoi le Finder et d'autres apps ne trouvent rien lors d'une recherche.
+de: Spotlight ist auf diesem Mac deaktiviert: Deshalb finden der Finder und andere Apps bei der Suche nichts.
+it: Spotlight è disattivato su questo Mac: per questo il Finder e altre app non trovano nulla con la ricerca.
+pt: O Spotlight está desativado neste Mac: por isso o Finder e outros apps não encontram nada na busca.
+
+ca: Són fitxers teus: revisa'ls bé. Els podràs recuperar des de la paperera fins que la buidis.
+en: These are your files: check them carefully. You can recover them from the Trash until you empty it.
+es: Son archivos tuyos: revísalos bien. Podrás recuperarlos desde la Papelera hasta que la vacíes.
+fr: Ce sont vos fichiers : vérifiez-les bien. Vous pourrez les récupérer depuis la corbeille tant que vous ne la videz pas.
+de: Das sind deine Dateien: Prüfe sie gut. Du kannst sie aus dem Papierkorb wiederherstellen, bis du ihn entleerst.
+it: Sono file tuoi: controllali bene. Potrai recuperarli dal Cestino finché non lo svuoti.
+pt: São arquivos seus: confira bem. Você poderá recuperá-los do Lixo até esvaziá-lo.
+
+ca: Tanca
+en: Quit
+es: Salir
+fr: Quitter
+de: Beenden
+it: Esci
+pt: Encerrar
+
+ca: Tanca l'app
+en: Quit App
+es: Salir de la app
+fr: Quitter l'app
+de: App beenden
+it: Chiudi l'app
+pt: Encerrar o app
+
+ca: Tancant…
+en: Quitting…
+es: Cerrando…
+fr: Fermeture…
+de: Wird beendet …
+it: Chiusura…
+pt: Encerrando…
+
+ca: Tasques puntuals per quan alguna cosa no va bé. No cal fer-les sovint: macOS ja es manté sol.
+en: One-off tasks for when something isn't working right. No need to run them often: macOS maintains itself.
+es: Tareas puntuales para cuando algo no va bien. No hace falta hacerlas a menudo: macOS ya se mantiene solo.
+fr: Tâches ponctuelles pour quand quelque chose ne va pas. Inutile de les faire souvent : macOS s'entretient tout seul.
+de: Einmalige Aufgaben, wenn etwas nicht richtig funktioniert. Nicht oft nötig: macOS pflegt sich selbst.
+it: Operazioni occasionali per quando qualcosa non va. Non serve farle spesso: macOS si mantiene da solo.
+pt: Tarefas pontuais para quando algo não vai bem. Não é preciso fazê-las com frequência: o macOS se mantém sozinho.
+
+ca: Tens el disc ple al %ld%%. Els elements segurs ja estan marcats: prem «Neteja» per moure'ls a la paperera.
+en: Your disk is %ld%% full. Safe items are already selected: click “Clean Up” to move them to the Trash.
+es: Tienes el disco lleno al %ld%%. Los elementos seguros ya están marcados: pulsa «Limpiar» para trasladarlos a la Papelera.
+fr: Votre disque est plein à %ld %%. Les éléments sûrs sont déjà sélectionnés : cliquez sur « Nettoyer » pour les placer dans la corbeille.
+de: Dein Volume ist zu %ld %% voll. Sichere Objekte sind schon ausgewählt: Klicke auf „Bereinigen“, um sie in den Papierkorb zu legen.
+it: Il disco è pieno al %ld%%. Gli elementi sicuri sono già selezionati: premi «Pulisci» per spostarli nel Cestino.
+pt: Seu disco está %ld%% cheio. Os itens seguros já estão marcados: clique em “Limpar” para movê-los para o Lixo.
+
+ca: Tens el disc ple al %ld%%. Neteja busca restes d'apps desinstal·lades, memòries cau i registres, sense tocar mai els fitxers del sistema.
+en: Your disk is %ld%% full. Neteja looks for leftovers from uninstalled apps, caches and logs, without ever touching system files.
+es: Tienes el disco lleno al %ld%%. Neteja busca restos de apps desinstaladas, cachés y registros, sin tocar nunca los archivos del sistema.
+fr: Votre disque est plein à %ld %%. Neteja cherche les restes d'apps désinstallées, les caches et les journaux, sans jamais toucher aux fichiers système.
+de: Dein Volume ist zu %ld %% voll. Neteja sucht Reste deinstallierter Apps, Caches und Protokolle, ohne je Systemdateien anzurühren.
+it: Il disco è pieno al %ld%%. Neteja cerca residui di app disinstallate, cache e log, senza mai toccare i file di sistema.
+pt: Seu disco está %ld%% cheio. O Neteja procura restos de apps desinstalados, caches e registros, sem nunca tocar nos arquivos do sistema.
+
+ca: Torna a analitzar
+en: Scan Again
+es: Volver a analizar
+fr: Analyser à nouveau
+de: Erneut analysieren
+it: Analizza di nuovo
+pt: Analisar de novo
+
+ca: Torna a analitzar (⌘R)
+en: Scan again (⌘R)
+es: Volver a analizar (⌘R)
+fr: Analyser à nouveau (⌘R)
+de: Erneut analysieren (⌘R)
+it: Analizza di nuovo (⌘R)
+pt: Analisar de novo (⌘R)
+
+ca: Torna a buscar
+en: Search Again
+es: Volver a buscar
+fr: Rechercher à nouveau
+de: Erneut suchen
+it: Cerca di nuovo
+pt: Buscar de novo
+
+ca: Torna a calcular
+en: Recalculate
+es: Volver a calcular
+fr: Recalculer
+de: Neu berechnen
+it: Ricalcola
+pt: Recalcular
+
+ca: Torna-ho a provar
+en: Try Again
+es: Volver a intentarlo
+fr: Réessayer
+de: Erneut versuchen
+it: Riprova
+pt: Tentar de novo
+
+ca: Tot el disc
+en: Whole disk
+es: Todo el disco
+fr: Tout le disque
+de: Gesamtes Volume
+it: Tutto il disco
+pt: Disco inteiro
+
+ca: Tria una app per veure'n la mida i els fitxers que ha deixat al Mac.
+en: Choose an app to see its size and the files it has left on your Mac.
+es: Elige una app para ver su tamaño y los archivos que ha dejado en el Mac.
+fr: Choisissez une app pour voir sa taille et les fichiers qu'elle a laissés sur le Mac.
+de: Wähle eine App, um ihre Größe und die Dateien zu sehen, die sie auf dem Mac hinterlassen hat.
+it: Scegli un'app per vederne le dimensioni e i file che ha lasciato sul Mac.
+pt: Escolha um app para ver o tamanho e os arquivos que ele deixou no Mac.
+
+ca: Ubicació protegida.
+en: Protected location.
+es: Ubicación protegida.
+fr: Emplacement protégé.
+de: Geschützter Ort.
+it: Posizione protetta.
+pt: Local protegido.
+
+ca: Versió %@
+en: Version %@
+es: Versión %@
+fr: Version %@
+de: Version %@
+it: Versione %@
+pt: Versão %@
+
+ca: Vols buidar la paperera?
+en: Empty the Trash?
+es: ¿Vaciar la Papelera?
+fr: Vider la corbeille ?
+de: Papierkorb entleeren?
+it: Svuotare il Cestino?
+pt: Esvaziar o Lixo?
+
+ca: Vols desactivar %@?
+en: Disable %@?
+es: ¿Desactivar %@?
+fr: Désactiver %@ ?
+de: %@ deaktivieren?
+it: Disattivare %@?
+pt: Desativar %@?
+
+ca: Vols desinstal·lar %@?
+en: Uninstall %@?
+es: ¿Desinstalar %@?
+fr: Désinstaller %@ ?
+de: %@ deinstallieren?
+it: Disinstallare %@?
+pt: Desinstalar %@?
+
+ca: Vols forçar la sortida de %@?
+en: Force quit %@?
+es: ¿Forzar la salida de %@?
+fr: Forcer %@ à quitter ?
+de: %@ sofort beenden?
+it: Forzare l'uscita da %@?
+pt: Forçar o encerramento de %@?
+
+ca: Vols moure %ld duplicat (%@) a la paperera?
+en: Move %ld duplicate (%@) to the Trash?
+es: ¿Trasladar %ld duplicado (%@) a la Papelera?
+fr: Placer %ld doublon (%@) dans la corbeille ?
+de: %ld Duplikat (%@) in den Papierkorb legen?
+it: Spostare %ld duplicato (%@) nel Cestino?
+pt: Mover %ld duplicado (%@) para o Lixo?
+
+ca: Vols moure %ld duplicats (%@) a la paperera?
+en: Move %ld duplicates (%@) to the Trash?
+es: ¿Trasladar %ld duplicados (%@) a la Papelera?
+fr: Placer %ld doublons (%@) dans la corbeille ?
+de: %ld Duplikate (%@) in den Papierkorb legen?
+it: Spostare %ld duplicati (%@) nel Cestino?
+pt: Mover %ld duplicados (%@) para o Lixo?
+
+ca: Vols moure %ld element (%@) a la paperera?
+en: Move %ld item (%@) to the Trash?
+es: ¿Trasladar %ld elemento (%@) a la Papelera?
+fr: Placer %ld élément (%@) dans la corbeille ?
+de: %ld Objekt (%@) in den Papierkorb legen?
+it: Spostare %ld elemento (%@) nel Cestino?
+pt: Mover %ld item (%@) para o Lixo?
+
+ca: Vols moure %ld elements (%@) a la paperera?
+en: Move %ld items (%@) to the Trash?
+es: ¿Trasladar %ld elementos (%@) a la Papelera?
+fr: Placer %ld éléments (%@) dans la corbeille ?
+de: %ld Objekte (%@) in den Papierkorb legen?
+it: Spostare %ld elementi (%@) nel Cestino?
+pt: Mover %ld itens (%@) para o Lixo?
+
+ca: Vols moure «%@» a la paperera?
+en: Move “%@” to the Trash?
+es: ¿Trasladar «%@» a la Papelera?
+fr: Placer « %@ » dans la corbeille ?
+de: „%@“ in den Papierkorb legen?
+it: Spostare «%@» nel Cestino?
+pt: Mover “%@” para o Lixo?
+
+ca: Vols tancar %@?
+en: Quit %@?
+es: ¿Salir de %@?
+fr: Quitter %@ ?
+de: %@ beenden?
+it: Chiudere %@?
+pt: Encerrar %@?
+
+ca: Vols treure les restes de %@?
+en: Remove %@ leftovers?
+es: ¿Eliminar los restos de %@?
+fr: Supprimer les restes de %@ ?
+de: Reste von %@ entfernen?
+it: Rimuovere i residui di %@?
+pt: Remover os restos de %@?
+
+ca: Xcode · Arxius de publicació
+en: Xcode · Archives
+es: Xcode · Archivos de publicación
+fr: Xcode · Archives
+de: Xcode · Archive
+it: Xcode · Archivi
+pt: Xcode · Arquivos de publicação
+
+ca: Xcode · Suport per a Apple Watch
+en: Xcode · Apple Watch support
+es: Xcode · Soporte para Apple Watch
+fr: Xcode · Prise en charge de l'Apple Watch
+de: Xcode · Apple Watch-Unterstützung
+it: Xcode · Supporto per Apple Watch
+pt: Xcode · Suporte para Apple Watch
+
+ca: Xcode · Suport per a iPhone
+en: Xcode · iPhone support
+es: Xcode · Soporte para iPhone
+fr: Xcode · Prise en charge de l'iPhone
+de: Xcode · iPhone-Unterstützung
+it: Xcode · Supporto per iPhone
+pt: Xcode · Suporte para iPhone
+
+ca: conté fotos o vídeos (%@)
+en: it contains photos or videos (%@)
+es: contiene fotos o vídeos (%@)
+fr: il contient des photos ou des vidéos (%@)
+de: es Fotos oder Videos enthält (%@)
+it: contiene foto o video (%@)
+pt: contém fotos ou vídeos (%@)
+
+ca: conté una fototeca (%@)
+en: it contains a Photos library (%@)
+es: contiene una fototeca (%@)
+fr: il contient une photothèque (%@)
+de: es eine Fotomediathek enthält (%@)
+it: contiene una libreria di Foto (%@)
+pt: contém uma fototeca (%@)
+
+ca: còpia del %@
+en: backup from %@
+es: copia del %@
+fr: sauvegarde du %@
+de: Backup vom %@
+it: backup del %@
+pt: backup de %@
+
+ca: de %@
+en: of %@
+es: de %@
+fr: sur %@
+de: von %@
+it: di %@
+pt: de %@
+
+ca: en total
+en: in total
+es: en total
+fr: au total
+de: insgesamt
+it: in totale
+pt: no total
+
+ca: l'app
+en: the app
+es: la app
+fr: l'app
+de: die App
+it: l'app
+pt: o app
+
+ca: la protecció de fotos no s'ha pogut verificar
+en: the photo protection couldn't be verified
+es: no se ha podido verificar la protección de fotos
+fr: la protection des photos n'a pas pu être vérifiée
+de: der Fotoschutz nicht überprüft werden konnte
+it: non è stato possibile verificare la protezione delle foto
+pt: não foi possível verificar a proteção de fotos
+
+ca: lliures
+en: free
+es: libres
+fr: libres
+de: frei
+it: liberi
+pt: livres
+
+ca: no s'ha pogut comprovar si conté fotos
+en: it couldn't be checked for photos
+es: no se ha podido comprobar si contiene fotos
+fr: impossible de vérifier s'il contient des photos
+de: nicht geprüft werden konnte, ob es Fotos enthält
+it: non è stato possibile verificare se contiene foto
+pt: não foi possível verificar se contém fotos
+
+ca: no s'ha pogut moure
+en: couldn't be moved
+es: no se ha podido mover
+fr: impossible de le déplacer
+de: konnte nicht bewegt werden
+it: non è stato possibile spostarlo
+pt: não foi possível mover
+
+ca: npm · Memòria cau
+en: npm · Cache
+es: npm · Caché
+fr: npm · Cache
+de: npm · Cache
+it: npm · Cache
+pt: npm · Cache
+
+ca: repetits
+en: duplicated
+es: repetidos
+fr: en double
+de: doppelt
+it: ripetuti
+pt: repetidos
+
+ca: sistema
+en: system
+es: sistema
+fr: système
+de: System
+it: sistema
+pt: sistema
+
+ca: Ítems d'inici del sistema…
+en: System Login Items…
+es: Ítems de inicio del sistema…
+fr: Éléments d'ouverture du système…
+de: Anmeldeobjekte des Systems …
+it: Elementi di login di sistema…
+pt: Itens de início do sistema…
+
+ca: Útil si algunes webs no carreguen o apunten a una adreça antiga després de canviar de xarxa.
+en: Useful if some websites don't load or point to an old address after changing networks.
+es: Útil si algunas webs no cargan o apuntan a una dirección antigua después de cambiar de red.
+fr: Utile si certains sites ne se chargent pas ou pointent vers une ancienne adresse après un changement de réseau.
+de: Hilfreich, wenn manche Websites nach einem Netzwerkwechsel nicht laden oder auf eine alte Adresse zeigen.
+it: Utile se alcuni siti non si caricano o puntano a un indirizzo vecchio dopo aver cambiato rete.
+pt: Útil se alguns sites não carregam ou apontam para um endereço antigo depois de trocar de rede.
+
+ca: és una foto, un vídeo o una fototeca
+en: it's a photo, a video or a Photos library
+es: es una foto, un vídeo o una fototeca
+fr: c'est une photo, une vidéo ou une photothèque
+de: es ein Foto, ein Video oder eine Fotomediathek ist
+it: è una foto, un video o una libreria di Foto
+pt: é uma foto, um vídeo ou uma fototeca
+
+ca: • Al Launchpad, agrupa les apps que no facis servir en una carpeta (arrossega'n una sobre una altra).
+en: • In Launchpad, group the apps you don't use into a folder (drag one onto another).
+es: • En el Launchpad, agrupa las apps que no uses en una carpeta (arrastra una sobre otra).
+fr: • Dans Launchpad, regroupez les apps inutilisées dans un dossier (faites-en glisser une sur une autre).
+de: • Fasse im Launchpad die Apps, die du nicht nutzt, in einem Ordner zusammen (ziehe eine auf eine andere).
+it: • In Launchpad, raggruppa le app che non usi in una cartella (trascinane una sopra un'altra).
+pt: • No Launchpad, agrupe os apps que você não usa em uma pasta (arraste um sobre outro).
+
+ca: • Si l'app té dades grans (per exemple, la biblioteca de Música o els vídeos de TV), les pots esborrar des de la mateixa app.
+en: • If the app has large data (for example, the Music library or TV videos), you can delete it from within the app.
+es: • Si la app tiene datos grandes (por ejemplo, la biblioteca de Música o los vídeos de TV), puedes eliminarlos desde la propia app.
+fr: • Si l'app contient beaucoup de données (par exemple, la bibliothèque Musique ou les vidéos de TV), vous pouvez les supprimer depuis l'app elle-même.
+de: • Hat die App große Daten (zum Beispiel die Musik-Mediathek oder TV-Videos), kannst du sie in der App selbst löschen.
+it: • Se l'app ha dati pesanti (per esempio, la libreria di Musica o i video di TV), puoi eliminarli dall'app stessa.
+pt: • Se o app tiver dados grandes (por exemplo, a biblioteca do Música ou os vídeos do TV), você pode apagá-los no próprio app.
+
+ca: • Treu-la del Dock: clic secundari a la icona › Opcions › Elimina del Dock.
+en: • Remove it from the Dock: Control-click its icon › Options › Remove from Dock.
+es: • Quítala del Dock: clic secundario en el icono › Opciones › Eliminar del Dock.
+fr: • Retirez-la du Dock : clic secondaire sur l'icône › Options › Supprimer du Dock.
+de: • Entferne sie aus dem Dock: Sekundärklick auf das Symbol › Optionen › Aus dem Dock entfernen.
+it: • Toglila dal Dock: clic secondario sull'icona › Opzioni › Rimuovi dal Dock.
+pt: • Remova do Dock: clique secundário no ícone › Opções › Remover do Dock.
+
+
+ca: %@ es torna a obrir sola: la reinicien serveis del sistema. Per aturar-los cal la contrasenya d'administrador.
+en: %@ keeps reopening: system services restart it. Stopping them requires an administrator password.
+es: %@ se vuelve a abrir sola: la reinician servicios del sistema. Para detenerlos se necesita la contraseña de administrador.
+fr: %@ se rouvre toute seule : des services système la relancent. Pour les arrêter, le mot de passe administrateur est nécessaire.
+de: %@ öffnet sich immer wieder: Systemdienste starten die App neu. Zum Stoppen ist ein Administratorpasswort nötig.
+it: %@ si riapre da sola: la riavviano dei servizi di sistema. Per fermarli serve la password di amministratore.
+pt: %@ volta a abrir sozinha: serviços do sistema a reiniciam. Para pará-los é necessária a senha de administrador.
+
+ca: Agents d'inici (cal contrasenya)
+en: Launch agents (password required)
+es: Agentes de inicio (requiere contraseña)
+fr: Agents de lancement (mot de passe requis)
+de: Startagenten (Passwort erforderlich)
+it: Agenti di avvio (password richiesta)
+pt: Agentes de início (requer senha)
+
+ca: Ajudants privilegiats (cal contrasenya)
+en: Privileged helpers (password required)
+es: Asistentes privilegiados (requiere contraseña)
+fr: Assistants privilégiés (mot de passe requis)
+de: Privilegierte Hilfsprogramme (Passwort erforderlich)
+it: Helper privilegiati (password richiesta)
+pt: Auxiliares privilegiados (requer senha)
+
+ca: Atura els serveis
+en: Stop Services
+es: Detener servicios
+fr: Arrêter les services
+de: Dienste stoppen
+it: Ferma i servizi
+pt: Parar serviços
+
+ca: Atura els serveis…
+en: Stop Services…
+es: Detener servicios…
+fr: Arrêter les services…
+de: Dienste stoppen …
+it: Ferma i servizi…
+pt: Parar serviços…
+
+ca: Aturant els serveis de %@ que la tornen a obrir…
+en: Stopping the %@ services that reopen it…
+es: Deteniendo los servicios de %@ que la vuelven a abrir…
+fr: Arrêt des services de %@ qui la relancent…
+de: Dienste von %@ werden gestoppt, die die App neu öffnen …
+it: Arresto dei servizi di %@ che la riaprono…
+pt: Parando os serviços de %@ que a reabrem…
+
+ca: Comprovant que no es torna a obrir…
+en: Checking that it doesn't reopen…
+es: Comprobando que no se vuelve a abrir…
+fr: Vérification qu'elle ne se rouvre pas…
+de: Es wird geprüft, ob sie sich erneut öffnet …
+it: Verifica che non si riapra…
+pt: Verificando se não reabre…
+
+ca: No s'han pogut aturar els serveis: %@
+en: The services couldn't be stopped: %@
+es: No se han podido detener los servicios: %@
+fr: Impossible d'arrêter les services : %@
+de: Die Dienste konnten nicht gestoppt werden: %@
+it: Impossibile fermare i servizi: %@
+pt: Não foi possível parar os serviços: %@
+
+ca: Serveis del sistema (cal contrasenya)
+en: System services (password required)
+es: Servicios del sistema (requiere contraseña)
+fr: Services système (mot de passe requis)
+de: Systemdienste (Passwort erforderlich)
+it: Servizi di sistema (password richiesta)
+pt: Serviços do sistema (requer senha)
+
+ca: Vols aturar els serveis de %@?
+en: Stop the %@ services?
+es: ¿Quieres detener los servicios de %@?
+fr: Arrêter les services de %@ ?
+de: Dienste von %@ stoppen?
+it: Vuoi fermare i servizi di %@?
+pt: Deseja parar os serviços de %@?
+
+ca: macOS et demanarà la contrasenya d'administrador. S'aturaran fins que reiniciïs: %@
+en: macOS will ask for your administrator password. They'll stay stopped until you restart: %@
+es: macOS te pedirá la contraseña de administrador. Se detendrán hasta que reinicies: %@
+fr: macOS vous demandera le mot de passe administrateur. Ils resteront arrêtés jusqu'au prochain redémarrage : %@
+de: macOS fragt nach deinem Administratorpasswort. Sie bleiben bis zum nächsten Neustart gestoppt: %@
+it: macOS ti chiederà la password di amministratore. Resteranno fermi fino al riavvio: %@
+pt: O macOS pedirá a senha de administrador. Ficarão parados até você reiniciar: %@
